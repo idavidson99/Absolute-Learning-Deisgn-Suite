@@ -1,0 +1,170 @@
+{% extends "base.html" %}
+{% set active_page = 'align' %}
+
+{% block title %}Learning Requirements — Summary & Alignment{% endblock %}
+{% block header_title %}Summary &amp; Alignment{% endblock %}
+{% block header_subtitle %}Review captured requirements before generating output{% endblock %}
+
+{% block content %}
+
+<section class="card glass">
+  <div class="card-head">
+    <div>
+      <div class="card-title">Alignment Summary</div>
+      <div class="card-sub">Check progress and validate captured requirements.</div>
+    </div>
+    <div class="card-actions">
+      <a class="btn btn-ghost" href="{{ url_for('requirements_chat', sid=session_id) }}">Back to chat</a>
+      <a class="btn btn-ghost" href="{{ url_for('export_summary', sid=session_id) }}">Export summary JSON</a>
+      <a class="btn" href="{{ url_for('proceed_to_designer', sid=session_id) }}">Proceed to Learning Design</a>
+      <a class="btn" href="{{ url_for('output', sid=session_id) }}">Output</a>
+    </div>
+  </div>
+
+  <div class="tiles">
+    {% for d in state.dimensions_order %}
+      {% set dim = state.dimensions[d] %}
+      <div class="tile">
+        <div class="tile-top">
+          <div class="tile-label">{{ dim.label }}</div>
+          <div class="tile-percent">{{ dim.percent }}%</div>
+        </div>
+        <div class="progress">
+          <div class="progress-bar" style="width: {{ dim.percent }}%"></div>
+        </div>
+        <div class="tile-foot">
+          <span class="pill {{ dim.status }}">{{ dim.status.replace('_',' ') }}</span>
+          <span class="tiny">{% if dim.latest_fact %}Updated{% else %}Not started{% endif %}</span>
+        </div>
+      </div>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="grid-2">
+  <div class="card glass">
+    <div class="card-head">
+      <div class="card-title">Captured requirements</div>
+      <div class="card-sub">This is what we will turn into the final structured output.</div>
+    </div>
+
+    <div class="sections">
+      {% for d in state.dimensions_order %}
+        {% set dim = state.dimensions[d] %}
+        <div class="section">
+          <div class="section-title">
+            <div>{{ dim.label }}</div>
+            <span class="pill {{ dim.status }}">{{ dim.status.replace('_',' ') }}</span>
+          </div>
+
+          {% set insight = insights.get(d, {}) %}
+
+          <div class="consultant">
+            {% if insight.get('synopsis') %}
+              <div class="consultant-block">
+                <div class="consultant-label"><b>Synopsis</b></div>
+                <div class="consultant-text">{{ insight.get('synopsis') }}</div>
+              </div>
+            {% endif %}
+
+            {% if insight.get('insight') %}
+              <div class="consultant-block">
+                <div class="consultant-label"><b>Consultant insight</b></div>
+                <div class="consultant-text muted">{{ insight.get('insight') }}</div>
+              </div>
+            {% endif %}
+
+            {% if insight.get('reassurance') %}
+              <div class="consultant-block">
+                <div class="consultant-label"><b>Reassurance</b></div>
+                <div class="consultant-text muted">{{ insight.get('reassurance') }}</div>
+              </div>
+            {% endif %}
+
+            {% if d == 'learning_suitability' %}
+              {% set caps = insight.get('capability_areas', []) %}
+              {% set behs = insight.get('behavioural_indicators', []) %}
+
+              {% if caps and caps|length > 0 %}
+                <div class="consultant-block">
+                  <div class="consultant-label"><b>Trainable capability areas</b></div>
+                  <ul class="bullets">
+                    {% for item in caps %}
+                      <li>{{ item }}</li>
+                    {% endfor %}
+                  </ul>
+                </div>
+              {% endif %}
+
+              {% if behs and behs|length > 0 %}
+                <div class="consultant-block">
+                  <div class="consultant-label"><b>Behavioural indicators</b></div>
+                  <ul class="bullets">
+                    {% for item in behs %}
+                      <li>{{ item }}</li>
+                    {% endfor %}
+                  </ul>
+                </div>
+              {% endif %}
+            {% endif %}
+          </div>
+
+          {% set items = summary.get(d, []) %}
+          {% if items and items|length > 0 %}
+            <details class="evidence">
+              <summary>Evidence captured</summary>
+              <ul class="bullets">
+                {% for item in items %}
+                  <li>{{ item }}</li>
+                {% endfor %}
+              </ul>
+            </details>
+          {% else %}
+            <div class="empty">No evidence captured yet for this section.</div>
+          {% endif %}
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+
+  <div class="card glass">
+    <div class="card-head">
+      <div class="card-title">Confirm &amp; generate</div>
+      <div class="card-sub">If anything is missing or incorrect, add it below. Otherwise generate the final output.</div>
+    </div>
+
+    <form method="post" class="stack">
+      <input type="hidden" name="action" value="send_correction">
+      <label class="label">Anything you’ve missed?</label>
+      <textarea name="correction_text" rows="6" placeholder="Add corrections or missing information…"></textarea>
+      <button class="btn btn-ghost" type="submit">Save correction</button>
+    </form>
+
+    <div class="divider"></div>
+
+    <form method="post" class="stack">
+      <input type="hidden" name="action" value="confirm_generate">
+      <button class="btn btn-wide" type="submit">Generate final output</button>
+      <div class="tiny muted">
+        This will create the JSON output using the captured requirements.
+      </div>
+    </form>
+
+    <div class="divider"></div>
+
+    <div class="callout">
+      <div class="callout-title">Debug</div>
+      <div class="tiny">
+        <div><b>LLM OK:</b> {{ "Yes" if state.debug.llm_ok else "No" }}</div>
+        <div><b>Source:</b> {{ state.debug.question_source or "n/a" }}</div>
+        <div><b>Fallback used:</b> {{ "Yes" if state.debug.used_fallback else "No" }}</div>
+        {% if state.debug.last_error %}
+          <div style="margin-top:8px;"><b>Last error:</b> {{ state.debug.last_error }}</div>
+        {% endif %}
+      </div>
+    </div>
+
+  </div>
+</section>
+
+{% endblock %}

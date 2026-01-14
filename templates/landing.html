@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% set active_page = 'home' %}
+
+{% block content %}
+  <div class="page">
+    <div class="header">
+      <h1 class="title">Learning Design Suite</h1>
+      <p class="subtitle">Choose how you want to start: diagnose a challenge first, or go straight into programme design.</p>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <div class="card-title">Requirements Gathering</div>
+        <div class="card-text">Use the guided diagnostic to clarify the business problem, performance gaps, constraints, and non-learning contributors. Produces a structured JSON handoff.</div>
+        <div class="card-actions">
+          <a class="btn primary" href="{{ url_for('requirements_chat') }}">Start diagnostic</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Learning Designer</div>
+        <div class="card-text">Design a learning programme directly. You can either enter a brief manually, or load a Requirements JSON from the diagnostic.</div>
+        <div class="card-actions">
+          <a class="btn primary" href="{{ url_for('designer_intake') }}">Open designer</a>
+        </div>
+      </div>
+    </div>
+  </div>
+{% endblock %}

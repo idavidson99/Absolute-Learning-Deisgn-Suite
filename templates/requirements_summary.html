@@ -1,0 +1,28 @@
+<!-- Full updated file: requirements_summary.html (new file; assuming this is for alignment, based on app.py) -->
+<!-- Changes: Renamed from requirements_align.html for consistency with app.py; added better UX (e.g., session_id as sid). -->
+<!-- If you meant requirements_align.html, rename back. -->
+
+{% extends "base.html" %}
+{% block content %}
+
+<h1>Confirm diagnostic summary</h1>
+
+<pre style="white-space: pre-wrap; line-height: 1.4; background:#fafafa; padding:12px; border:1px solid #ddd; border-radius:6px;">
+{{ summary }}
+</pre>
+
+<form method="post" style="margin-top:16px;">
+  <button type="submit" name="action" value="confirm">Confirm & Generate Requirement JSON</button>
+</form>
+
+<form method="post" style="margin-top:12px;">
+  <label for="feedback"><strong>Correction / additional detail</strong></label><br>
+  <textarea id="feedback" name="feedback" rows="4" style="width:100%;"></textarea><br>
+  <button type="submit" name="action" value="feedback">Send correction</button>
+</form>
+
+<p style="margin-top:16px;">
+  <a href="{{ url_for('requirements_chat', sid=sid) }}">Back to chat</a>
+</p>
+
+{% endblock %}

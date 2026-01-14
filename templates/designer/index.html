@@ -1,0 +1,159 @@
+{% extends "base.html" %}
+{% set active_page = 'designer_intake' %}
+
+{% block title %}Learning Designer{% endblock %}
+
+{% block extra_head %}
+  <link rel="stylesheet" href="{{ url_for('static', filename='designer/designer.css') }}">
+{% endblock %}
+
+{% block header_title %}Learning Designer{% endblock %}
+{% block header_subtitle %}Design a programme from a brief or from Requirements JSON{% endblock %}
+
+{% block content %}
+  <div class="page">
+    <div class="{% if hide_mode_panel %}grid-1{% else %}grid-2{% endif %}">
+
+      {% if not hide_mode_panel %}
+      <div class="card">
+        <div class="card-title">Mode</div>
+        <div class="card-text">Choose how you want to start. Manual is best when the client already has a clear brief. Integrated uses the Requirements JSON output.</div>
+
+        <div style="display:flex; gap:12px; margin-top:12px; flex-wrap:wrap;">
+          <div class="pill">
+            <input type="radio" id="mode_manual" name="mode_pick" value="manual" {% if mode != 'integrated' %}checked{% endif %}>
+            <label for="mode_manual">Manual</label>
+          </div>
+          <div class="pill">
+            <input type="radio" id="mode_integrated" name="mode_pick" value="integrated" {% if mode == 'integrated' %}checked{% endif %}>
+            <label for="mode_integrated">Integrated (Requirements JSON)</label>
+          </div>
+        </div>
+
+        <hr style="margin:16px 0; opacity:.2;">
+
+        <div class="card-title" style="font-size:14px;">Load Requirements JSON</div>
+        <div class="card-text">Upload the JSON exported from the Requirements app (Summary &amp; Alignment → Export summary JSON).</div>
+
+        <form method="POST" action="{{ url_for('designer_load_requirements') }}" enctype="multipart/form-data" style="margin-top:10px; display:flex; gap:10px; align-items:center; flex-wrap:wrap;">
+          <input type="file" name="requirements_json" accept="application/json" required>
+          <button class="btn primary" type="submit">Load JSON</button>
+        </form>
+
+        {% if last_requirements and mapped %}
+          <div style="margin-top:14px;" class="card-text">
+            <b>Loaded:</b> Requirements JSON is available and will be used to prefill the brief in Integrated mode.
+          </div>
+        {% endif %}
+      </div>
+      {% endif %}
+
+      <div class="card">
+        <div class="card-title">Programme brief</div>
+        <div class="card-text">Fill in the fields below. In Integrated mode, you can leave fields blank and they will be auto-filled from the loaded Requirements JSON.</div>
+
+        {% if error %}
+          <div class="alert" style="margin-top:12px;">{{ error }}</div>
+        {% endif %}
+
+        <form method="POST" action="{{ url_for('designer_generate') }}" style="margin-top:12px;">
+          <input type="hidden" id="mode" name="mode" value="{{ mode|default('manual') }}">
+
+          <div class="form-row">
+            <label>Target KPI</label>
+            <input type="text" name="target_kpi" value="{{ (prefill.target_kpi if prefill and (mode == 'integrated') else (last.target_kpi if last and last.target_kpi is defined else '')) }}" placeholder="e.g., Increase conversion from 10% to 30%" />
+          </div>
+
+          <div class="form-row">
+            <label>Business problem</label>
+            <textarea name="business_problem" rows="8" placeholder="Describe the challenge to solve (or leave blank in Integrated mode)">{{ (prefill.business_problem if prefill and (mode == 'integrated') else (last.business_problem if last and last.business_problem is defined else '')) }}</textarea>
+          </div>
+
+          <div class="form-row">
+            <label>Refinement notes (optional)</label>
+            <textarea name="refinement_notes" rows="5" placeholder="Optional constraints, preferred approach, audience nuances…">{{ (prefill.refinement_notes if prefill and (mode == 'integrated') else (last.refinement_notes if last and last.refinement_notes is defined else '')) }}</textarea>
+          </div>
+
+          <div class="grid-2" style="margin-top:12px;">
+            <div class="form-row">
+              <label>Go-live date</label>
+              <input type="date" name="go_live_date" value="{{ (last.go_live_date if last and last.go_live_date is defined else '') }}" />
+            </div>
+            <div class="form-row">
+              <label>Time horizon (days)</label>
+              <input type="number" name="time_horizon_days" value="{{ (last.time_horizon_days if last and last.time_horizon_days is defined else '90') }}" />
+            </div>
+            <div class="form-row">
+              <label>Headcount</label>
+              <input type="number" name="headcount" value="{{ (last.headcount if last and last.headcount is defined else '400') }}" />
+            </div>
+            <div class="form-row">
+              <label>Cohort size</label>
+              <input type="number" name="cohort_size" value="{{ (last.cohort_size if last and last.cohort_size is defined else '12') }}" />
+            </div>
+            <div class="form-row">
+              <label>Regions</label>
+              <input type="text" name="regions" value="{{ (last.regions if last and last.regions is defined else 'EUR,NAM,APA,LAM,IMEA') }}" />
+            </div>
+            <div class="form-row">
+              <label>Language</label>
+              <input type="text" name="language" value="{{ (last.language if last and last.language is defined else 'English') }}" />
+            </div>
+            <div class="form-row">
+              <label>Modality</label>
+              <input type="text" name="modality" value="{{ (last.modality if last and last.modality is defined else 'Virtual') }}" />
+            </div>
+            <div class="form-row">
+              <label>Tools</label>
+              <input type="text" name="tools" value="{{ (last.tools if last and last.tools is defined else 'Teams') }}" />
+            </div>
+            <div class="form-row">
+              <label>Programme length (weeks)</label>
+              <input type="number" name="program_length_weeks" value="{{ (last.program_length_weeks if last and last.program_length_weeks is defined else '12') }}" />
+            </div>
+            <div class="form-row">
+              <label>Audience</label>
+              <select name="audience">
+                {% set aud = (last.audience if last and last.audience is defined else 'leaders') %}
+                <option value="leaders" {% if aud == 'leaders' %}selected{% endif %}>Leaders</option>
+                <option value="commercial_leaders" {% if aud == 'commercial_leaders' %}selected{% endif %}>Commercial leaders</option>
+                <option value="sales" {% if aud == 'sales' %}selected{% endif %}>Sales</option>
+                <option value="all" {% if aud == 'all' %}selected{% endif %}>All</option>
+              </select>
+            </div>
+          </div>
+
+          <div style="display:flex; gap:12px; margin-top:16px; align-items:center; flex-wrap:wrap;">
+            <button class="btn primary" type="submit">Generate programme</button>
+          </div>
+        </form>
+
+        {% if last_requirements and mapped %}
+          <div style="margin-top:14px;" class="card-text">
+            <b>Preview (from Requirements JSON)</b><br>
+            <span style="opacity:.8;">KPI suggestion:</span> {{ mapped[0] }}<br>
+            <span style="opacity:.8;">Brief preview:</span> {{ mapped[1][:220] }}{% if mapped[1]|length > 220 %}…{% endif %}
+          </div>
+        {% endif %}
+
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Toggle manual / integrated mode
+    const manual = document.getElementById('mode_manual');
+    const integrated = document.getElementById('mode_integrated');
+    const hiddenMode = document.getElementById('mode');
+    function syncMode(){
+      if (!hiddenMode) return;
+      // If the picker isn't present (e.g., when arriving via "Proceed to Learning Design"),
+      // we keep the server-provided default in the hidden input.
+      if (!manual && !integrated) return;
+      hiddenMode.value = (integrated && integrated.checked) ? 'integrated' : 'manual';
+    }
+    if (manual) manual.addEventListener('change', syncMode);
+    if (integrated) integrated.addEventListener('change', syncMode);
+    syncMode();
+  </script>
+{% endblock %}

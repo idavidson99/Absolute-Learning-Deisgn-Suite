@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+{% set active_page = 'test' %}
+
+{% block header_title %}Test Harness{% endblock %}
+{% block header_subtitle %}Load a scenario to jump to chat, alignment or output{% endblock %}
+
+{% block content %}
+<div class="grid grid-2">
+  <div class="card">
+    <div class="card-h">
+      <h3>Load a test scenario</h3>
+      <p class="muted">This creates a new session with pre-filled state, so you can test summary/alignment without answering every question.</p>
+    </div>
+
+    {% if error %}
+      <div class="alert">{{ error }}</div>
+    {% endif %}
+
+    <form method="post" class="form">
+      <label class="label">Scenario</label>
+      <select name="scenario" class="input" required>
+        <option value="" disabled selected>Select a scenario…</option>
+        {% for s in scenarios %}
+          <option value="{{ s }}">{{ s }}</option>
+        {% endfor %}
+      </select>
+
+      <div style="height:12px"></div>
+
+      <label class="label">Open at</label>
+      <div class="radio-row">
+        <label class="radio"><input type="radio" name="stage" value="chat" checked> Chat</label>
+        <label class="radio"><input type="radio" name="stage" value="align"> Summary &amp; Alignment</label>
+        <label class="radio"><input type="radio" name="stage" value="output"> Output</label>
+      </div>
+
+      <div style="height:14px"></div>
+
+      <button class="btn" type="submit">Load scenario</button>
+    </form>
+  </div>
+
+  <div class="card">
+    <div class="card-h">
+      <h3>How to add scenarios</h3>
+      <p class="muted">Drop additional <code>.json</code> state files into <code>test_scenarios/</code>. They should look like a normal exported session (keys like <code>turns</code>, <code>facts</code>, <code>status</code>, <code>confidence</code>).</p>
+    </div>
+    <div class="mono small">
+      <div><b>Folder:</b> test_scenarios/</div>
+      <div><b>Examples included:</b></div>
+      <ul>
+        <li>sales_start.json</li>
+        <li>sales_mid.json</li>
+        <li>sales_closure.json</li>
+      </ul>
+    </div>
+  </div>
+</div>
+{% endblock %}

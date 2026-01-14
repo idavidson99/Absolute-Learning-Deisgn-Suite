@@ -1,0 +1,147 @@
+{
+  "created": 1768401629,
+  "summary": "AI-designed journey (budget-aware)",
+  "intake": {
+    "target_kpi": "Improve on-the-job performance against the stated business objective.",
+    "business_problem": "Business problem: You are experiencing a material performance shortfall against the required commercial outcome. This appears to be driven by inconsistent value articulation, insufficient discovery to understand customer context, limited ability to adapt the pitch when challenged.\r\n\r\nBusiness impact: The shortfall is affecting commission and perceived earnings potential. It is also creating pressure on confidence and morale, which can further depress performance. There is also perceived organisational risk if performance does not recover.\r\n\r\nPerformance gaps: The evidence suggests several observable gaps: pre-call preparation is inconsistent, discovery is not consistently used to understand customer needs, value is not consistently articulated in the customer's terms, sellers revert to a standard script when challenged.\r\n\r\nRoot causes: This appears to be driven by limited shared understanding of customer value, insufficient practice and feedback on adapting messaging, limited coaching bandwidth to reinforce behaviours.\r\n\r\nConstraints: Time and bandwidth constraints will limit what can be done through heavy facilitation. Span of control (e.g., high number of direct reports) reduces the feasibility of intensive 1:1 coaching. Geographical distribution will require approaches that work across time zones and local contexts.\r\n\r\nTarget audience: The primary audience is a sales population of roughly 50 people. The group is distributed across roughly 15 countries, which creates variability in context and support. There is meaningful variation in tenure and confidence, which affects how consistently the desired behaviours can be applied.\r\n\r\nNon-learning contributors (out of scope): A key non-learning contributor is limited coaching capacity (time/span of control). Incentives/targets may be shaping behaviours; training alone is unlikely to resolve this if misaligned.",
+    "go_live_date": "2026-02-01",
+    "time_horizon_days": 90,
+    "headcount": 50,
+    "cohort_size": 12,
+    "regions": "EUR,NAM,APA,LAM,IMEA",
+    "language": "English",
+    "modality": "Virtual",
+    "tools": "Teams",
+    "program_length_weeks": 12,
+    "audience": "commercial",
+    "refinement_notes": "Trainable capability areas:\r\n- Translate product capabilities into customer-specific value (reframing and positioning).\r\n- Tailor sales conversations to different customer contexts (avoid script-only pitching).\r\n- Consultative discovery: asking questions to understand the customer’s business and problems.\r\n- Active listening and probing to surface and validate customer needs.\r\n- Structured meeting preparation: clarifying customer intent, hypotheses, and desired outcomes.\r\n\r\nBehavioural indicators:\r\n- Reps ask purposeful discovery questions before presenting a solution.\r\n- Reps reflect back the customer problem and confirm understanding before pitching.\r\n- Reps translate features into customer outcomes (value framed in the customer's language).\r\n- Pitch is adapted to stakeholder priorities rather than delivered as a fixed script.\r\n- Each call has a simple pre-call plan (hypothesis, desired outcome, next step).\r\n- When challenged, reps link back to customer value rather than reverting to product detail."
+  },
+  "modules": [
+    {
+      "step": 1,
+      "id": "uncover_your_client_s_situation",
+      "title": "Uncover your client’s situation",
+      "learning_objectives": [
+        "Apply questioning techniques to understand the client situation",
+        "Listen actively to identify and summarize your client situation and their needs",
+        "Apply the 5 golden rules of client-centric communication"
+      ],
+      "default_duration_min": 180,
+      "modality": "virtual",
+      "gap_weeks_after": 3
+    },
+    {
+      "step": 2,
+      "id": "discovering_value",
+      "title": "Discovering value",
+      "learning_objectives": [
+        "Develop detailed client proﬁles by identifying jobs to be done, pains to be alleviated and gains to be achieved",
+        "Distinguish between the initial and the true value gap",
+        "Uncover the true value space through deep understanding of the business consequences of client challenges"
+      ],
+      "default_duration_min": 180,
+      "modality": "virtual",
+      "gap_weeks_after": 3
+    },
+    {
+      "step": 3,
+      "id": "effective_pitching",
+      "title": "Effective Pitching",
+      "learning_objectives": [
+        "Make your audience aware of a challenge and show how it’s relevant to them.",
+        "Provide valuable ideas for solving the challenge",
+        "Bring your plans to life through compelling communication with a personal touch"
+      ],
+      "default_duration_min": 180,
+      "modality": "virtual",
+      "gap_weeks_after": 3
+    },
+    {
+      "step": 4,
+      "id": "handling_objections",
+      "title": "Handling Objections",
+      "learning_objectives": [
+        "Explore the most common types of objections and their underlying reasons .",
+        "Apply objection-handling techniques and strengthen your relationship with the prospect.",
+        "Reframe objections as opportunities and steer the conversation accordingly."
+      ],
+      "default_duration_min": 180,
+      "modality": "virtual",
+      "gap_weeks_after": 3
+    },
+    {
+      "step": 5,
+      "id": "difficult_client_conversations",
+      "title": "Difficult Client Conversations",
+      "learning_objectives": [
+        "Address client concerns or complaints in a way which strengthens your relationship",
+        "Deliver difﬁcult messages to your clients with care",
+        "Embed commitment and consideration to promote a positive outcome of a difﬁcult client conversation"
+      ],
+      "default_duration_min": 180,
+      "modality": "virtual",
+      "gap_weeks_after": 3
+    },
+    {
+      "step": 6,
+      "id": "co_creating_through",
+      "title": "Co-creating Through",
+      "learning_objectives": [
+        "Explain the beneﬁts of co-creating value with stakeholders.",
+        "Evaluate their co-creation process to address their challenges.",
+        "Develop a strategy to facilitate value co-creation .",
+        "Act as a catalyst for collaboration within their own organization and networks.",
+        "Demonstrate how to collaborate with different stakeholders effectively",
+        "Develop advanced skills to foster collaboration, effective communication, and conﬂict resolution within diverse networks."
+      ],
+      "default_duration_min": 180,
+      "modality": "virtual",
+      "gap_weeks_after": 3
+    },
+    {
+      "step": 7,
+      "id": "feedback_for_growth",
+      "title": "Feedback for Growth",
+      "learning_objectives": [
+        "Discuss the importance of ongoing feedback",
+        "Learn to distinguish observations from interpretations when giving feedback",
+        "Recognize and overcome feedback blockers"
+      ],
+      "default_duration_min": 180,
+      "modality": "virtual",
+      "gap_weeks_after": 3
+    },
+    {
+      "step": 8,
+      "id": "renew_business_and_strengthen_your_results",
+      "title": "Renew Business and Strengthen your Results",
+      "learning_objectives": [
+        "Proactively steer business renewal – the partnership meeting",
+        "Develop your sales team in a strength-based way",
+        "Team supervision with own cases",
+        "Group feedback session, outlook & program closing"
+      ],
+      "default_duration_min": 180,
+      "modality": "virtual",
+      "gap_weeks_after": 3
+    }
+  ],
+  "circles_after_steps": [
+    1,
+    3,
+    5
+  ],
+  "estimated_cost_eur": 22000,
+  "commentary": {
+    "why_modules": "The selected modules are designed to address the identified performance gaps in the sales population. Starting with 'Uncover Your Client’s Situation' ensures that learners develop strong questioning techniques to understand client needs, which is crucial for effective sales. Following this, 'Discovering Value' helps them articulate the specific value propositions tailored to the client context. 'Effective Pitching' builds on the previous modules by teaching how to present solutions compellingly, while 'Handling Objections' prepares them to respond to challenges without reverting to scripted responses. 'Difficult Client Conversations' equips them with skills to manage complex client interactions effectively. 'Co-Creating Through' emphasizes collaboration with clients, fostering a partnership mindset. 'Feedback for Growth' allows learners to receive and provide constructive feedback, reinforcing new behaviors. Finally, 'Renew Business and Strengthen Your Results' ties everything together by focusing on practical applications and reinforcing the learning through real business scenarios.",
+    "red_thread": "This learner journey is woven together by a focus on enhancing client engagement and value articulation. Each module builds on the previous one, creating a cohesive narrative where learners first understand their clients deeply, then articulate tailored solutions, handle objections gracefully, and engage in meaningful conversations that strengthen client relationships. The journey culminates in applying these skills in real-world contexts, ensuring that learners can translate their new knowledge into improved performance.",
+    "spacing": "The default spacing of three weeks between modules allows sufficient time for learners to absorb the content, practice their skills, and reflect on their learning before moving on to the next module. This pacing is particularly important given the geographical distribution of the audience, as it accommodates their varying schedules and allows for asynchronous practice.",
+    "circles": "Circles are included after the first, third, and fifth modules to provide opportunities for peer coaching and practice, addressing the high transfer risk associated with applying new skills in real client interactions. These sessions will allow learners to share experiences, role-play scenarios, and receive immediate feedback from peers, enhancing the learning experience.",
+    "reverse_validation": {
+      "how_it_meets_needs": "The selected modules directly address the performance gaps identified in the business problem. By focusing on uncovering client needs, articulating value, and effectively managing objections, the modules equip learners with the necessary skills to improve their on-the-job performance. The inclusion of feedback mechanisms also ensures ongoing development and reinforcement of desired behaviors.",
+      "extra_value": "This journey not only aims to improve performance against the stated business objectives but also fosters a culture of continuous learning and collaboration among the sales team. By incorporating peer circles, learners will develop a support network that encourages sharing best practices and challenges, ultimately enhancing team morale and confidence.",
+      "gaps_or_risks": "One potential gap is the limited coaching bandwidth mentioned in the business problem. While circles provide peer support, the effectiveness of this journey will depend on the commitment of participants to engage actively in these sessions. Additionally, the geographical distribution may pose challenges in scheduling circles, which could impact participation rates."
+    },
+    "gpt_error": ""
+  }
+}

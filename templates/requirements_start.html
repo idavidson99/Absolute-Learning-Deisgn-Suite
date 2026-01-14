@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% set active_page = 'home' %}
+
+{% block title %}Learning Requirements — Start{% endblock %}
+{% block header_title %}Learning requirements{% endblock %}
+{% block header_subtitle %}Choose your starting point{% endblock %}
+
+{% block content %}
+<div class="page">
+  <div class="header">
+    <h1 class="title">Where are you starting from?</h1>
+    <p class="subtitle">This helps us tailor the requirements capture to your situation.</p>
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <div class="card-title">I want help identifying the real learning challenge</div>
+      <div class="card-text">
+        Start with a short guided prompt to capture what triggered this initiative, then continue into the diagnostic chat.
+      </div>
+      <div class="card-actions">
+        <a class="btn" href="{{ url_for('requirements_path_a') }}">Start guided diagnostic</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">I already understand the challenge</div>
+      <div class="card-text">
+        Go straight into requirements intake chat and capture business outcomes, audience, constraints, and non-learning contributors.
+      </div>
+      <div class="card-actions">
+        <a class="btn" href="{{ url_for('requirements_chat') }}">Define learning requirements</a>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

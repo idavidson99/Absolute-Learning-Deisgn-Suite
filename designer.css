@@ -1,0 +1,206 @@
+:root{
+  --bg:#f4f6fa;
+  --card:#ffffff;
+  --navy:#1a2a42;
+  --text:#1f2937;
+  --muted:#6b7280;
+  --line:#2d384d;
+  --accent:#ff4d4f;
+  --border:#d2dae7;
+  --shadow: 0 20px 50px rgba(16,24,40,.12);
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+  background: linear-gradient(180deg, #fbfbfd 0%, var(--bg) 65%);
+  color:var(--text);
+}
+/*
+  The app uses a shared base layout (sidebar + main content).
+  Constrain designer pages to prevent horizontal overflow and make long text readable.
+*/
+.page{
+  min-height:100vh;
+  width:100%;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 18px;
+}
+.container{max-width:1200px;margin:0 auto;padding:24px}
+.topbar{
+  background:var(--navy);
+  color:#fff;
+  padding:18px 24px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.brand{display:flex;gap:12px;align-items:center}
+.brand-mark{
+  width:38px;height:38px;border-radius:12px;
+  display:grid;place-items:center;
+  background:rgba(255,255,255,.08);
+  font-weight:700;
+}
+.brand-title{font-weight:800;letter-spacing:.2px}
+.brand-subtitle{font-size:13px;opacity:.8;margin-top:2px}
+.link{color:#fff;text-decoration:none;opacity:.9}
+.link:hover{opacity:1;text-decoration:underline}
+.hero{padding:20px 4px 8px}
+.hero.compact{padding-top:8px}
+h1{margin:0 0 6px;font-size:36px}
+.hero p{margin:0;color:var(--muted)}
+.card{
+  background:var(--card);
+  border:1px solid rgba(210,218,231,.8);
+  border-radius:18px;
+  box-shadow:var(--shadow);
+  padding:18px;
+  margin-top:18px;
+  overflow:hidden;
+}
+.card-header h2{margin:0 0 6px}
+.card-header p{margin:0;color:var(--muted)}
+.muted{color:var(--muted)}
+.alert{
+  margin-top:12px;
+  padding:10px 12px;
+  border-radius:12px;
+  background: rgba(255,77,79,.10);
+  border:1px solid rgba(255,77,79,.25);
+  color:#7f1d1d;
+  font-weight:600;
+}
+.form .field{margin-bottom:14px}
+label{display:block;font-weight:700;margin-bottom:6px}
+input, textarea, select{
+  width:100%;
+  padding:12px 12px;
+  border-radius:14px;
+  border:1px solid rgba(210,218,231,.95);
+  background:#fff;
+  outline:none;
+  font-size:14px;
+}
+textarea{resize:vertical}
+input:focus, textarea:focus, select:focus{border-color:rgba(26,42,66,.55); box-shadow:0 0 0 4px rgba(26,42,66,.10)}
+.hint{font-size:12px;color:var(--muted);margin-top:6px}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.grid-1{display:grid;grid-template-columns:1fr;gap:14px}
+.grid-3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
+.actions{display:flex;align-items:center;gap:14px;margin-top:12px}
+.microcopy{font-size:12px;color:var(--muted)}
+.btn{
+  display:inline-flex;align-items:center;gap:10px;
+  padding:12px 16px;border-radius:999px;
+  border:1px solid rgba(255,77,79,.35);
+  background:var(--accent);
+  color:#fff;
+  font-weight:800;
+  cursor:pointer;
+  text-decoration:none;
+}
+.btn.secondary{
+  background:#fff;
+  color:var(--text);
+  border:1px solid rgba(210,218,231,1);
+}
+.btn:hover{filter:brightness(.98)}
+.btn-arrow{font-weight:900}
+.summary-row{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.summary-actions{display:flex;gap:10px;flex-wrap:wrap}
+.image-frame{
+  border-radius:16px;
+  background: var(--bg);
+  padding:14px;
+  /* Fit the journey map to the page width (no sideways scrolling). */
+  overflow:hidden;
+}
+.program-image{
+  display:block;
+  width:100%;
+  height:auto;
+  max-width:100%;
+  border-radius:14px;
+}
+.code{
+  background:#0b1020;
+  color:#e5e7eb;
+  padding:14px;
+  border-radius:14px;
+  overflow:auto;
+  font-size:12px;
+}
+.stack h3{margin:18px 0 6px}
+.stack p{
+  margin:0;
+  color:var(--text);
+  line-height:1.5;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+.refine-gpt{margin-bottom:18px}
+.listgrid{
+  display:grid;
+  grid-template-columns: 1fr 180px 1fr;
+  gap:14px;
+  align-items:stretch;
+  margin-top:12px;
+}
+/* Prevent long option labels / content from widening the whole layout */
+.listgrid > *{min-width:0;}
+.listgrid select{min-width:0; max-width:100%;}
+.module-detail, .code, .image-frame{max-width:100%;}
+.code{white-space:pre-wrap; overflow-wrap:anywhere;}
+/* Prevent long option text forcing the grid wider than the viewport */
+.listgrid > *{ min-width:0; }
+select{ max-width:100%; }
+.list-controls{
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+  justify-content:center;
+  align-items:stretch;
+}
+.spacer{height:18px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;padding-top:6px}
+.chip{
+  border:1px solid rgba(210,218,231,1);
+  background:#fff;
+  border-radius:999px;
+  padding:10px 12px;
+  font-weight:700;
+  cursor:pointer;
+}
+.circle-row{display:flex;gap:10px}
+.circle-row select{flex:1}
+.module-detail{
+  border:1px solid rgba(210,218,231,1);
+  border-radius:14px;
+  padding:12px;
+  background:#fff;
+  min-height:210px;
+}
+.detail-title{font-weight:900;margin-bottom:6px}
+.detail-sub{font-weight:800;margin:10px 0 6px}
+.detail-list{margin:0;padding-left:18px;color:var(--text)}
+.preview{
+  width:100%;
+  border-radius:14px;
+  border:1px solid rgba(210,218,231,1);
+}
+
+/* Module details block sits below the module list boxes */
+.module-detail-wrap{margin-top:14px}
+@media (max-width: 980px){
+  .grid-2,.grid-3{grid-template-columns:1fr}
+  .listgrid{grid-template-columns:1fr}
+  .list-controls{flex-direction:row;flex-wrap:wrap}
+}
+
+/* Divider between module selection and circle management */
+.section-divider{border:0;border-top:1px solid rgba(210,218,231,1);margin:18px 0;}
+

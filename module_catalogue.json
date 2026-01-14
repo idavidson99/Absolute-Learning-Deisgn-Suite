@@ -1,0 +1,1710 @@
+[
+  {
+    "id": "critical_decision_making",
+    "title": "Critical Decision Making",
+    "learning_objectives": [
+      "Understand the importance of taking a strategic approach to decision-making",
+      "Apply an objective process when making decisions",
+      "Evaluate their own decision-making process and identify opportunities for improvement"
+    ],
+    "source_page": 4,
+    "default_duration_min": 180,
+    "modality": "virtual",
+    "cohorts_designed": [
+      "leaders"
+    ],
+    "cohorts_suitable": [
+      "leaders"
+    ]
+  },
+  {
+    "id": "data_literacy_fundamentals",
+    "title": "Data Literacy Fundamentals",
+    "learning_objectives": [
+      "Develop the ability to describe what data is and its goal",
+      "Identify primary data activities",
+      "Critically question data and results"
+    ],
+    "source_page": 5,
+    "default_duration_min": 180,
+    "modality": "virtual",
+    "cohorts_designed": [
+      "young_talent"
+    ],
+    "cohorts_suitable": [
+      "commercial",
+      "commercial_leaders",
+      "leaders",
+      "professionals",
+      "young_talent"
+    ]
+  },
+  {
+    "id": "excel",
+    "title": "Excel",
+    "learning_objectives": [
+      "Build a solid understanding of working with data in Excel",
+      "Learn the most common Excel functions and calculations",
+      "Learn at their own pace, in their own level, from beginner to the absolute expert"
+    ],
+    "source_page": 6,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  },
+  {
+    "id": "overcoming_data_obstacles",
+    "title": "Overcoming Data Obstacles",
+    "learning_objectives": [
+      "Analyze the characteristics of high-quality datasets",
+      "Identify and rectify common errors in existing datasets",
+      "Apply strategies to prevent common data mistakes and enhance the quality of data entries"
+    ],
+    "source_page": 7,
+    "default_duration_min": 180,
+    "modality": "virtual",
+    "cohorts_designed": [
+      "young_talent"
+    ],
+    "cohorts_suitable": [
+      "commercial",
+      "professionals",
+      "young_talent"
+    ]
+  },
+  {
+    "id": "power_bi",
+    "title": "Power BI",
+    "learning_objectives": [
+      "Build a solid understanding of working with Power BI",
+      "Learn the most common Power BI functions and features",
+      "Learn in their own level, from beginner to the advanced",
+      "Connect, import, transform and prepare data",
+      "Use DAX formulas for data analysis",
+      "Build an interactive and dynamic dashboard"
+    ],
+    "source_page": 8,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  },
+  {
+    "id": "power_bi_level_1",
+    "title": "Power BI Level 1",
+    "learning_objectives": [
+      "Analyze large datasets and share them with their team or organization",
+      "Would like to visualize their data",
+      "Are looking for the next generation of tooling",
+      "Build a dashboard with attractive visualizations from several data sources",
+      "Load and edit data sources in the Power Query data model",
+      "Make use of DAX formulas to analyze your data",
+      "Create powerful visualizations and click-through dashboards",
+      "Publish and share online dashboards"
+    ],
+    "source_page": 9,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  },
+  {
+    "id": "power_bi_level_2",
+    "title": "Power BI Level 2",
+    "learning_objectives": [
+      "Want to take their dashboard to the next level",
+      "Have a solid foundation, but want to learn what else is possible",
+      "Set up parameters values for scenario analysis",
+      "Build advanced custom tooltip pages that add a layer of insight to existing visuals",
+      "Implement conditional formatting of visuals",
+      "Create waterfall charts",
+      "Create year-to-date calculations",
+      "Add row-level security so that a single dashboard can be reused by multiple people with varying levels of access to the data"
+    ],
+    "source_page": 10,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  },
+  {
+    "id": "problem_solving",
+    "title": "Problem Solving",
+    "learning_objectives": [
+      "Recognize the importance of structured problem solving in the workplace",
+      "Apply a structured problem solving framework to various types of problems",
+      "Use a problem solving mindset when faced with challenges"
+    ],
+    "source_page": 11,
+    "default_duration_min": 180,
+    "modality": "virtual",
+    "cohorts_designed": [
+      "professionals"
+    ],
+    "cohorts_suitable": [
+      "commercial",
+      "professionals"
+    ]
+  },
+  {
+    "id": "storytelling_with_data",
+    "title": "Storytelling with Data",
+    "learning_objectives": [
+      "Use the most effective visuals to convey their message",
+      "Remove clutter, provide focus and direct the attention of their audience to their key messages"
+    ],
+    "source_page": 12,
+    "default_duration_min": 180,
+    "modality": "virtual",
+    "cohorts_designed": [
+      "professionals"
+    ],
+    "cohorts_suitable": [
+      "commercial",
+      "commercial_leaders",
+      "leaders",
+      "professionals"
+    ]
+  },
+  {
+    "id": "strategy_and_prioritization",
+    "title": "Strategy and Prioritization",
+    "learning_objectives": [
+      "Reﬂect on the organization’s goal and the way in which their team contributes to this",
+      "Deconstruct their goal and prioritize it into drivers that inﬂuence it",
+      "Deﬁne the strategic actions they and their team can take to improve the team’s strategic focus"
+    ],
+    "source_page": 13,
+    "default_duration_min": 180,
+    "modality": "virtual",
+    "cohorts_designed": [
+      "leaders"
+    ],
+    "cohorts_suitable": [
+      "commercial_leaders",
+      "leaders"
+    ]
+  },
+  {
+    "id": "actionable_communication",
+    "title": "Actionable Communication",
+    "learning_objectives": [
+      "Apply the principles of message structuring to effectively communicate opinions,",
+      "Facilitate productive conversations by making suggestions and providing arguments",
+      "Apply conversation strategies to address and overcome resistance to a proposal"
+    ],
+    "source_page": 14,
+    "default_duration_min": 180,
+    "modality": "virtual",
+    "cohorts_designed": [
+      "young_talent"
+    ],
+    "cohorts_suitable": [
+      "young_talent"
+    ]
+  },
+  {
+    "id": "active_listening",
+    "title": "Active Listening",
+    "learning_objectives": [
+      "Understand how they can deepen their connection with someone by using The",
+      "Learn concrete behavioral techniques that help them descend under ‘the waterline’",
+      "Become aware of common pitfalls that make their active listening skills ineffective"
+    ],
+    "source_page": 15,
+    "default_duration_min": 180,
+    "modality": "virtual",
+    "cohorts_designed": [
+      "young_talent"
+    ],
+    "cohorts_suitable": [
+      "commercial",
+      "professionals",
+      "young_talent"
+    ]
+  },
+  {
+    "id": "alignment_and_conflict",
+    "title": "Alignment and Conflict",
+    "learning_objectives": [
+      "Learn about different communication styles that can be applied in difﬁcult/conﬂict situations",
+      "Understand personal alignment style preferences and tendencies",
+      "Practice the different styles in order to become ﬂexible in its use"
+    ],
+    "source_page": 16,
+    "default_duration_min": 180,
+    "modality": "virtual",
+    "cohorts_designed": [
+      "professionals"
+    ],
+    "cohorts_suitable": [
+      "commercial",
+      "commercial_leaders",
+      "leaders",
+      "professionals"
+    ]
+  },
+  {
+    "id": "conscious_communication",
+    "title": "Conscious Communication",
+    "learning_objectives": [
+      "Gain a better understanding of the different levels of communication within a conversation or meeting",
+      "Learn which interventions to use to switch between different levels of communication",
+      "Learn how to take the lead and move the situation forward when they're stuck"
+    ],
+    "source_page": 17,
+    "default_duration_min": 180,
+    "modality": "virtual",
+    "cohorts_designed": [
+      "young_talent"
+    ],
+    "cohorts_suitable": [
+      "commercial",
+      "professionals",
+      "young_talent"
+    ]
+  },
+  {
+    "id": "empathy_trust",
+    "title": "Empathy & Trust",
+    "learning_objectives": [
+      "Understand the true meaning of empathy and how it differs from sympathy",
+      "Discover concrete behavioral techniques that help them empathize, build trust and create a connection with someone",
+      "Learn to avoid common pitfalls and mistakes that undermine empathetic and trust-building behavior"
+    ],
+    "source_page": 18,
+    "default_duration_min": 180,
+    "modality": "virtual",
+    "cohorts_designed": [
+      "professionals"
+    ],
+    "cohorts_suitable": [
+      "commercial",
+      "professionals",
+      "young_talent"
+    ]
+  },
+  {
+    "id": "impactful_influencing",
+    "title": "Impactful Influencing",
+    "learning_objectives": [
+      "Recognize attitude and stance of a conversation counterpart",
+      "Understand the effect their stance has on the stance of a counterpart",
+      "Practice to actively switch between inﬂuencing approaches"
+    ],
+    "source_page": 19,
+    "default_duration_min": 180,
+    "modality": "virtual",
+    "cohorts_designed": [
+      "professionals"
+    ],
+    "cohorts_suitable": [
+      "commercial",
+      "commercial_leaders",
+      "leaders",
+      "professionals"
+    ]
+  },
+  {
+    "id": "assertiveness_work",
+    "title": "Assertiveness @ Work",
+    "learning_objectives": [
+      "Have a general understanding of what effective, assertive behavior is",
+      "Learn to be clear and direct, ensuring others know what they’re thinking and what they want",
+      "Learn how to apply the right amount of pressure that is needed for a certain person or situation"
+    ],
+    "source_page": 20,
+    "default_duration_min": 180,
+    "modality": "virtual",
+    "cohorts_designed": [
+      "young_talent"
+    ],
+    "cohorts_suitable": [
+      "commercial",
+      "professionals",
+      "young_talent"
+    ]
+  },
+  {
+    "id": "persuading_with_value_profiles",
+    "title": "Persuading with Value Profiles",
+    "learning_objectives": [
+      "Discover their own values and how they inﬂuence their communication",
+      "Understand values that are different from their own",
+      "Develop strategies to identify what other people value",
+      "Adapt their communication to appeal to the values of the person they’re speaking with"
+    ],
+    "source_page": 21,
+    "default_duration_min": 180,
+    "modality": "virtual",
+    "cohorts_designed": [
+      "professionals"
+    ],
+    "cohorts_suitable": [
+      "commercial",
+      "commercial_leaders",
+      "leaders",
+      "professionals"
+    ]
+  },
+  {
+    "id": "ask_receive_feedback",
+    "title": "Ask & Receive Feedback",
+    "learning_objectives": [
+      "Proactively ask for feedback",
+      "Receive feedback with an open attitude",
+      "Ensure the feedback they receive is concrete and useful"
+    ],
+    "source_page": 22,
+    "default_duration_min": 180,
+    "modality": "virtual",
+    "cohorts_designed": [
+      "young_talent"
+    ],
+    "cohorts_suitable": [
+      "young_talent"
+    ]
+  },
+  {
+    "id": "feedback_for_growth",
+    "title": "Feedback for Growth",
+    "learning_objectives": [
+      "Discuss the importance of ongoing feedback",
+      "Learn to distinguish observations from interpretations when giving feedback",
+      "Recognize and overcome feedback blockers"
+    ],
+    "source_page": 23,
+    "default_duration_min": 180,
+    "modality": "virtual",
+    "cohorts_designed": [
+      "professionals"
+    ],
+    "cohorts_suitable": [
+      "commercial",
+      "professionals"
+    ]
+  },
+  {
+    "id": "feedback_for_leaders",
+    "title": "Feedback for Leaders",
+    "learning_objectives": [
+      "Ask proactively for speciﬁc feedback",
+      "Receive feedback with an open attitude",
+      "Articulate feedback that’s useful and practical for their team"
+    ],
+    "source_page": 24,
+    "default_duration_min": 180,
+    "modality": "virtual",
+    "cohorts_designed": [
+      "leaders"
+    ],
+    "cohorts_suitable": [
+      "commercial_leaders",
+      "leaders"
+    ]
+  },
+  {
+    "id": "growth_mindset",
+    "title": "Growth Mindset",
+    "learning_objectives": [
+      "Recognize and inﬂuence their ﬁxed and growth mindset",
+      "Use challenges and feedback as instruments for growth",
+      "Use goal-setting to direct their learning"
+    ],
+    "source_page": 25,
+    "default_duration_min": 180,
+    "modality": "virtual",
+    "cohorts_designed": [
+      "young_talent"
+    ],
+    "cohorts_suitable": [
+      "young_talent"
+    ]
+  },
+  {
+    "id": "personal_strengths",
+    "title": "Personal Strengths",
+    "learning_objectives": [
+      "Use the Core Quality Quadrant to increase their self-awareness",
+      "Collect feedback from their peers",
+      "Create an action plan for developing their personal strengths"
+    ],
+    "source_page": 26,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  },
+  {
+    "id": "creative_thinking",
+    "title": "Creative Thinking",
+    "learning_objectives": [
+      "Recognize the importance of creative thinking in the workplace",
+      "Use divergent and convergent thinking to ﬁnd creative solutions to problems",
+      "Assess their creative thinking process and how external factors inﬂuence it"
+    ],
+    "source_page": 27,
+    "default_duration_min": 180,
+    "modality": "virtual",
+    "cohorts_designed": [
+      "young_talent"
+    ],
+    "cohorts_suitable": [
+      "commercial",
+      "professionals",
+      "young_talent"
+    ]
+  },
+  {
+    "id": "manage_your_energy",
+    "title": "Manage Your Energy",
+    "learning_objectives": [
+      "Learn how to manage their energy based on the four internal batteries",
+      "Develop strategies that help them recharge your batteries",
+      "Explore what’s essential for them in managing their energy and focus on this"
+    ],
+    "source_page": 28,
+    "default_duration_min": 180,
+    "modality": "virtual",
+    "cohorts_designed": [
+      "young_talent"
+    ],
+    "cohorts_suitable": [
+      "commercial",
+      "professionals",
+      "young_talent"
+    ]
+  },
+  {
+    "id": "resilience",
+    "title": "Resilience",
+    "learning_objectives": [
+      "Identify priorities so they can achieve their goals",
+      "Plan tasks according to those goals and priorities",
+      "Develop strategies to overcome obstacles that challenge their plan"
+    ],
+    "source_page": 29,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  },
+  {
+    "id": "project_essentials",
+    "title": "Project Essentials",
+    "learning_objectives": [
+      "Break down projects into logical steps and take dependencies into consideration",
+      "Assess the optimal role for the stakeholders in projects and involve them accordingly"
+    ],
+    "source_page": 30,
+    "default_duration_min": 180,
+    "modality": "virtual",
+    "cohorts_designed": [
+      "young_talent"
+    ],
+    "cohorts_suitable": [
+      "young_talent"
+    ]
+  },
+  {
+    "id": "slide_writing",
+    "title": "Slide-Writing",
+    "learning_objectives": [
+      "Align their slides to their goal & audience",
+      "Deﬁne Key Messages that support their Goal",
+      "Apply Design Principles to get their message across"
+    ],
+    "source_page": 31,
+    "default_duration_min": 180,
+    "modality": "virtual",
+    "cohorts_designed": [
+      "young_talent"
+    ],
+    "cohorts_suitable": [
+      "young_talent"
+    ]
+  },
+  {
+    "id": "structured_storytelling",
+    "title": "Structured Storytelling",
+    "learning_objectives": [
+      "Start and ﬁnish their story in a compelling way",
+      "Substantiate their key message with clear logic and reasoning",
+      "Practice to tailor a message to the audience and goal"
+    ],
+    "source_page": 32,
+    "default_duration_min": 180,
+    "modality": "virtual",
+    "cohorts_designed": [
+      "young_talent"
+    ],
+    "cohorts_suitable": [
+      "young_talent"
+    ]
+  },
+  {
+    "id": "the_power_of_ownership",
+    "title": "The Power of Ownership",
+    "learning_objectives": [
+      "Recognize the characteristics of an ownership mindset",
+      "Adopt an ownership mindset that helps them feel in control",
+      "Demonstrate ownership by being proactive"
+    ],
+    "source_page": 33,
+    "default_duration_min": 180,
+    "modality": "virtual",
+    "cohorts_designed": [
+      "young_talent"
+    ],
+    "cohorts_suitable": [
+      "young_talent"
+    ]
+  },
+  {
+    "id": "taking_initiative",
+    "title": "Taking Initiative",
+    "learning_objectives": [
+      "Explain which beneﬁts and challenges they associate with initiative",
+      "Understand that all initiatives move through the phases of imagining, planning,",
+      "Apply new tools and techniques to overcome their challenges in speciﬁc phases of the Spiral of Creation"
+    ],
+    "source_page": 34,
+    "default_duration_min": 180,
+    "modality": "virtual",
+    "cohorts_designed": [
+      "young_talent"
+    ],
+    "cohorts_suitable": [
+      "young_talent"
+    ]
+  },
+  {
+    "id": "powerpoint_essentials",
+    "title": "PowerPoint Essentials",
+    "learning_objectives": [
+      "Increase their productivity by working more efﬁcient",
+      "Work consistently and precise",
+      "Compose an effective slide by using composition, text, icons and pictures"
+    ],
+    "source_page": 35,
+    "default_duration_min": 180,
+    "modality": "virtual",
+    "cohorts_designed": [
+      "young_talent"
+    ],
+    "cohorts_suitable": [
+      "commercial",
+      "professionals",
+      "young_talent"
+    ]
+  },
+  {
+    "id": "building_networks",
+    "title": "Building Networks",
+    "learning_objectives": [
+      "Discuss the importance of professional networking and its impact on career and business outcomes.",
+      "Recognize limiting beliefs and build networking conﬁdence",
+      "Develop a networking strategy to initiate, build, and maintain meaningful and trusting relationships."
+    ],
+    "source_page": 36,
+    "default_duration_min": 180,
+    "modality": "virtual",
+    "cohorts_designed": [
+      "professionals"
+    ],
+    "cohorts_suitable": [
+      "commercial",
+      "professionals"
+    ]
+  },
+  {
+    "id": "cross_cultural_collaboration",
+    "title": "Cross-Cultural Collaboration",
+    "learning_objectives": [
+      "Recognize cultural differences and their impact on communication and collaboration.",
+      "Use cultural knowledge to address cultural differences constructively.",
+      "Adopt proactive, preventative, or reactive strategies to encourage inclusive interactions."
+    ],
+    "source_page": 37,
+    "default_duration_min": 180,
+    "modality": "virtual",
+    "cohorts_designed": [
+      "professionals"
+    ],
+    "cohorts_suitable": [
+      "commercial",
+      "professionals",
+      "young_talent"
+    ]
+  },
+  {
+    "id": "demystifying_diversity",
+    "title": "Demystifying Diversity &",
+    "learning_objectives": [
+      "Understand D&I and experience the diversity dimensions",
+      "Translate knowledge of D&I into actionable behaviors",
+      "Deﬁne a personal and organizational action plan on how to contribute to a more diverse and inclusive organization"
+    ],
+    "source_page": 38,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  },
+  {
+    "id": "effective_pitching",
+    "title": "Effective Pitching",
+    "learning_objectives": [
+      "Make your audience aware of a challenge and show how it’s relevant to them.",
+      "Provide valuable ideas for solving the challenge",
+      "Bring your plans to life through compelling communication with a personal touch"
+    ],
+    "source_page": 39,
+    "default_duration_min": 180,
+    "modality": "virtual",
+    "cohorts_designed": [
+      "leaders"
+    ],
+    "cohorts_suitable": [
+      "commercial",
+      "commercial_leaders",
+      "leaders",
+      "professionals"
+    ]
+  },
+  {
+    "id": "find_your_focus",
+    "title": "Find Your Focus",
+    "learning_objectives": [
+      "Evaluate where they can gain the most time",
+      "Overcome their focus killers by applying the right techniques",
+      "Set clear boundaries for themselves and others"
+    ],
+    "source_page": 40,
+    "default_duration_min": 180,
+    "modality": "virtual",
+    "cohorts_designed": [
+      "professionals"
+    ],
+    "cohorts_suitable": [
+      "commercial",
+      "professionals",
+      "young_talent"
+    ]
+  },
+  {
+    "id": "leading_change_with_or",
+    "title": "Leading Change With or",
+    "learning_objectives": [
+      "Become aware of their position and sources of legitimacy",
+      "Experiment with different leadership approaches to successfully lead changes",
+      "Deﬁne an approach to involve others in change"
+    ],
+    "source_page": 41,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  },
+  {
+    "id": "managing_upwards",
+    "title": "Managing Upwards",
+    "learning_objectives": [
+      "Recognize ego states and their impact on the outcomes of conversations",
+      "Understand what causes them to adopt a non-adult ego state",
+      "Intentionally express themselves from a certain ego state to drive conversations toward adult-to-adult transactions",
+      "Evaluate their own conversations using transactional analysis"
+    ],
+    "source_page": 42,
+    "default_duration_min": 180,
+    "modality": "virtual",
+    "cohorts_designed": [
+      "professionals"
+    ],
+    "cohorts_suitable": [
+      "commercial",
+      "commercial_leaders",
+      "leaders",
+      "professionals"
+    ]
+  },
+  {
+    "id": "navigating_change",
+    "title": "Navigating Change",
+    "learning_objectives": [
+      "Recognize and handle the emotions and behaviors they - and others - may experience during change",
+      "Adopt a positive, agile and adaptable attitude towards change.",
+      "Create their personal change plan to work through future work-focused change successfully"
+    ],
+    "source_page": 43,
+    "default_duration_min": 180,
+    "modality": "virtual",
+    "cohorts_designed": [
+      "professionals"
+    ],
+    "cohorts_suitable": [
+      "commercial",
+      "professionals",
+      "young_talent"
+    ]
+  },
+  {
+    "id": "presenting_yourself",
+    "title": "Presenting Yourself",
+    "learning_objectives": [
+      "Learn how to be ﬂexible to achieve the goal of their presentation",
+      "Gain practical tips on how to present themselves in a multitude of everyday situations and environments",
+      "Practice how to improvise and present on the spot"
+    ],
+    "source_page": 44,
+    "default_duration_min": 180,
+    "modality": "virtual",
+    "cohorts_designed": [
+      "professionals"
+    ],
+    "cohorts_suitable": [
+      "commercial",
+      "professionals"
+    ]
+  },
+  {
+    "id": "storylining",
+    "title": "Storylining",
+    "learning_objectives": [
+      "Apply structure as well as clear logic and reasoning to their proposal",
+      "Align their message with their goal and audience"
+    ],
+    "source_page": 45,
+    "default_duration_min": 180,
+    "modality": "virtual",
+    "cohorts_designed": [
+      "professionals"
+    ],
+    "cohorts_suitable": [
+      "commercial",
+      "professionals"
+    ]
+  },
+  {
+    "id": "sincere_conversations",
+    "title": "Sincere Conversations",
+    "learning_objectives": [
+      "Learn how to use the OIDR-framework to achieve success in sincere conversations",
+      "Practice how to address D&I issues in a constructive way"
+    ],
+    "source_page": 46,
+    "default_duration_min": 180,
+    "modality": "virtual",
+    "cohorts_designed": [
+      "professionals"
+    ],
+    "cohorts_suitable": [
+      "commercial",
+      "commercial_leaders",
+      "leaders",
+      "professionals",
+      "young_talent"
+    ]
+  },
+  {
+    "id": "stakeholder_management",
+    "title": "Stakeholder Management",
+    "learning_objectives": [
+      "Identify key stakeholders and assess their level of inﬂuence, interest and engagement",
+      "Create a tailored communication strategy to engage with each stakeholder (group)",
+      "Evaluate their engagement strategy to mitigate potential risks"
+    ],
+    "source_page": 47,
+    "default_duration_min": 180,
+    "modality": "virtual",
+    "cohorts_designed": [
+      "professionals"
+    ],
+    "cohorts_suitable": [
+      "commercial",
+      "professionals"
+    ]
+  },
+  {
+    "id": "unconscious_bias",
+    "title": "Unconscious Bias",
+    "learning_objectives": [
+      "Uncover and experience which biases inﬂuence D&I at work",
+      "Create an approach and an accountability plan to mitigate typical biases"
+    ],
+    "source_page": 48,
+    "default_duration_min": 180,
+    "modality": "virtual",
+    "cohorts_designed": [
+      "professionals"
+    ],
+    "cohorts_suitable": [
+      "commercial",
+      "commercial_leaders",
+      "leaders",
+      "professionals",
+      "young_talent"
+    ]
+  },
+  {
+    "id": "adaptive_empowerment",
+    "title": "Adaptive Empowerment",
+    "learning_objectives": [
+      "Identify the level of skill and learning motivation of their team members to determine their empowerment approach",
+      "Adapt their behaviors to entrust their team members with responsibilities and provide the support that enables them to take charge of their actions and decisions",
+      "Practice facilitating conversations to make their team members feel empowered to generate insights that lead to actions"
+    ],
+    "source_page": 50,
+    "default_duration_min": 180,
+    "modality": "virtual",
+    "cohorts_designed": [
+      "leaders"
+    ],
+    "cohorts_suitable": [
+      "commercial_leaders",
+      "leaders"
+    ]
+  },
+  {
+    "id": "business_storytelling",
+    "title": "Business Storytelling",
+    "learning_objectives": [
+      "Learn how to motivate and build trust with engaging presentations",
+      "Recognize how the use of storytelling can strengthen their data",
+      "Gain the ability to get an audience on their side every time"
+    ],
+    "source_page": 51,
+    "default_duration_min": 180,
+    "modality": "virtual",
+    "cohorts_designed": [
+      "professionals"
+    ],
+    "cohorts_suitable": [
+      "commercial",
+      "commercial_leaders",
+      "leaders",
+      "professionals"
+    ]
+  },
+  {
+    "id": "coaching",
+    "title": "Coaching",
+    "learning_objectives": [
+      "Understand what coaching is and how it drives personal growth",
+      "Practice bringing depth into the conversation by using open-ended questions",
+      "Effectively apply the GROW model"
+    ],
+    "source_page": 52,
+    "default_duration_min": 180,
+    "modality": "virtual",
+    "cohorts_designed": [
+      "leaders"
+    ],
+    "cohorts_suitable": [
+      "commercial_leaders",
+      "leaders"
+    ]
+  },
+  {
+    "id": "competency_based",
+    "title": "Competency-Based",
+    "learning_objectives": [
+      "Practice the 4 phases of the competency-based interview to optimize their skills and circumvent bias",
+      "Probe their candidate’s answers to go beyond the expected (STAR-)answers",
+      "Know how to assess their candidate’s answers to make an objective decision"
+    ],
+    "source_page": 53,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  },
+  {
+    "id": "difficult_conversations",
+    "title": "Difficult Conversations",
+    "learning_objectives": [
+      "Gain conﬁdence to face difﬁcult conversations head-on",
+      "Know how to help the other person accept the difﬁcult message"
+    ],
+    "source_page": 54,
+    "default_duration_min": 180,
+    "modality": "virtual",
+    "cohorts_designed": [
+      "leaders"
+    ],
+    "cohorts_suitable": [
+      "commercial",
+      "commercial_leaders",
+      "leaders",
+      "professionals"
+    ]
+  },
+  {
+    "id": "goal_setting_with_your_team",
+    "title": "Goal Setting with Your Team",
+    "learning_objectives": [
+      "Drive engagement for shared goals among team members",
+      "Create awareness of the big picture within their team",
+      "Practice setting goals in the right way"
+    ],
+    "source_page": 55,
+    "default_duration_min": 180,
+    "modality": "virtual",
+    "cohorts_designed": [
+      "leaders"
+    ],
+    "cohorts_suitable": [
+      "commercial_leaders",
+      "leaders"
+    ]
+  },
+  {
+    "id": "hiring_beyond_bias",
+    "title": "Hiring Beyond Bias",
+    "learning_objectives": [
+      "Discover how bias informs their hiring decisions and how to work around it",
+      "Deﬁne success and competencies for the role they are recruiting for",
+      "Prepare their interview questions and structure to mitigate bias in the hiring process"
+    ],
+    "source_page": 56,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  },
+  {
+    "id": "s",
+    "title": "s",
+    "learning_objectives": [
+      "Deﬁne success and competencies for the role they are recruiting for",
+      "Prepare competency-based interview questions to collect the insights they need",
+      "Build rapport and establish connection with their candidate"
+    ],
+    "source_page": 57,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  },
+  {
+    "id": "leader_mindset",
+    "title": "Leader Mindset",
+    "learning_objectives": [
+      "Identify their current mindset and how it compares to that of an empowering leader",
+      "Explain the beneﬁts of adopting the leader mindset",
+      "Acknowledge the factors impacting the adoption of the leader mindset",
+      "Align their thoughts and behaviors with the leader mindset"
+    ],
+    "source_page": 58,
+    "default_duration_min": 180,
+    "modality": "virtual",
+    "cohorts_designed": [
+      "leaders"
+    ],
+    "cohorts_suitable": [
+      "commercial_leaders",
+      "leaders"
+    ]
+  },
+  {
+    "id": "leadership_values",
+    "title": "Leadership Values",
+    "learning_objectives": [
+      "Realize how their core values are the foundation for their leadership",
+      "Identify the behaviors that strengthen their value-driven leadership"
+    ],
+    "source_page": 59,
+    "default_duration_min": 180,
+    "modality": "virtual",
+    "cohorts_designed": [
+      "leaders"
+    ],
+    "cohorts_suitable": [
+      "commercial_leaders",
+      "leaders"
+    ]
+  },
+  {
+    "id": "managing_stress_and",
+    "title": "Managing Stress and",
+    "learning_objectives": [
+      "Discover how to recognize stress and energy levels in their team",
+      "Understand which support strategies safeguard optimum stress & energy levels in the team",
+      "Design an action plan to enable their team to prioritize their wellbeing."
+    ],
+    "source_page": 60,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  },
+  {
+    "id": "performance_conversations",
+    "title": "Performance Conversations",
+    "learning_objectives": [
+      "Provide performance feedback in a caring yet challenging way",
+      "Address under and over performance",
+      "Structure their performance reviews for success"
+    ],
+    "source_page": 61,
+    "default_duration_min": 180,
+    "modality": "virtual",
+    "cohorts_designed": [
+      "leaders"
+    ],
+    "cohorts_suitable": [
+      "commercial_leaders",
+      "leaders"
+    ]
+  },
+  {
+    "id": "psychological_safety",
+    "title": "Psychological Safety",
+    "learning_objectives": [
+      "Learn to recognize drivers of psychological safety and the interventions needed to nurture it",
+      "Practice creating an authentic feeling of safety within their team"
+    ],
+    "source_page": 62,
+    "default_duration_min": 180,
+    "modality": "virtual",
+    "cohorts_designed": [
+      "leaders"
+    ],
+    "cohorts_suitable": [
+      "commercial_leaders",
+      "leaders"
+    ]
+  },
+  {
+    "id": "speak_with_presence",
+    "title": "Speak with Presence",
+    "learning_objectives": [
+      "Boost the impact of presentations with nonverbal communication, including body language, vocal variety and eye contact",
+      "Discover how the right mindset helps enhance their stage presence",
+      "Learn how to create optimal connection with their audience"
+    ],
+    "source_page": 63,
+    "default_duration_min": 180,
+    "modality": "virtual",
+    "cohorts_designed": [
+      "leaders"
+    ],
+    "cohorts_suitable": [
+      "commercial",
+      "commercial_leaders",
+      "leaders",
+      "professionals"
+    ]
+  },
+  {
+    "id": "talent_development",
+    "title": "Talent Development",
+    "learning_objectives": [
+      "Facilitate and encourage personal and professional development amongst their team members",
+      "Link talent development goals to organizational goals",
+      "Structure talent development (conversations) for success"
+    ],
+    "source_page": 64,
+    "default_duration_min": 180,
+    "modality": "virtual",
+    "cohorts_designed": [
+      "leaders"
+    ],
+    "cohorts_suitable": [
+      "commercial_leaders",
+      "leaders"
+    ]
+  },
+  {
+    "id": "empowerment",
+    "title": "Empowerment",
+    "learning_objectives": [
+      "Recognize the value of empowering leadership in leading complex teams.",
+      "Cultivate the mindsets of an empowering leader, associated beliefs, and their impact on leadership roles and practices.",
+      "Challenge beliefs that limit their ability to embrace empowering mindsets.",
+      "Recognize the beneﬁts of authenticity as a leader.",
+      "Explore strategies to integrate their inner state with their professional identity.",
+      "Develop skills for leading authentically and inspiring others, fostering an environment of inspiration and growth."
+    ],
+    "source_page": 67,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  },
+  {
+    "id": "embracing_an_empowering",
+    "title": "Embracing an Empowering",
+    "learning_objectives": [
+      "Recognize the value of empowering leadership in leading complex teams.",
+      "Cultivate the mindsets of an empowering leader, associated beliefs, and their impact on leadership roles and practices.",
+      "Challenge beliefs that limit their ability to embrace empowering mindsets."
+    ],
+    "source_page": 68,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  },
+  {
+    "id": "embodying_an_authentic",
+    "title": "Embodying an Authentic",
+    "learning_objectives": [
+      "Recognize the beneﬁts of authenticity as a leader.",
+      "Explore strategies to integrate their inner state with their professional identity.",
+      "Develop skills for leading authentically and inspiring others, fostering an environment of inspiration and growth."
+    ],
+    "source_page": 69,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  },
+  {
+    "id": "purpose_driven",
+    "title": "Purpose-Driven",
+    "learning_objectives": [
+      "Describe the value and beneﬁts of having a purpose for achieving personal and professional fulﬁllment.",
+      "Formulate a values-driven purpose statement that yields positive stakeholder outcomes and societal contributions.",
+      "Apply pitching skills to align others on a shared purpose and inspire them to take action.",
+      "Explain the value, beneﬁts and conditions of an environment for (autonomous)",
+      "Steer outcomes and give others the autonomy they need to make progress.",
+      "Facilitate effective team evolution conversations for rapid learning cycles and improvement."
+    ],
+    "source_page": 70,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  },
+  {
+    "id": "leading_with_impact",
+    "title": "Leading with Impact",
+    "learning_objectives": [
+      "Describe the value and beneﬁts of having a purpose for achieving personal and professional fulﬁllment.",
+      "Formulate a values-driven purpose statement that yields positive stakeholder outcomes and societal contributions.",
+      "Apply pitching skills to align others on a shared purpose and inspire them to take action."
+    ],
+    "source_page": 71,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  },
+  {
+    "id": "stimulating_autonomous",
+    "title": "Stimulating Autonomous",
+    "learning_objectives": [
+      "Explain the value, beneﬁts and conditions of an environment for (autonomous) continuous learning and improvement.",
+      "Steer outcomes and give others the autonomy they need to make progress.",
+      "Facilitate effective team evolution conversations for rapid learning cycles and improvement."
+    ],
+    "source_page": 72,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  },
+  {
+    "id": "resilience_and",
+    "title": "Resilience and",
+    "learning_objectives": [
+      "Recognize the signs of stress in themselves and their teams.",
+      "Demonstrate the application of psychological safety principles to foster well-being in their teams.",
+      "Organize and facilitate discussions about stress and well-being by structuring meetings and creating an environment that encourages open sharing.",
+      "Communicate and deliver a clear, engaging message that encourages the team to commit to change.",
+      "Support team members through the change curve and in navigating their emotions,",
+      "Acknowledge different perspectives and emotions while engaging their team in possible solutions."
+    ],
+    "source_page": 73,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  },
+  {
+    "id": "fostering_well_being",
+    "title": "Fostering Well-Being",
+    "learning_objectives": [
+      "Recognize the signs of stress in themselves and their teams.",
+      "Demonstrate the application of psychological safety principles to foster well-being in their teams.",
+      "Organize and facilitate discussions about stress and well-being by structuring meetings and creating an environment that encourages open sharing."
+    ],
+    "source_page": 74,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  },
+  {
+    "id": "maximizing_adaptability",
+    "title": "Maximizing Adaptability",
+    "learning_objectives": [
+      "Communicate and deliver a clear, engaging message that encourages the team to commit to change.",
+      "Support team members through the change curve and in navigating their emotions, thoughts and behaviors.",
+      "Acknowledge different perspectives and emotions while engaging their team in possible solutions."
+    ],
+    "source_page": 75,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  },
+  {
+    "id": "co_creating_through",
+    "title": "Co-creating Through",
+    "learning_objectives": [
+      "Explain the beneﬁts of co-creating value with stakeholders.",
+      "Evaluate their co-creation process to address their challenges.",
+      "Develop a strategy to facilitate value co-creation .",
+      "Act as a catalyst for collaboration within their own organization and networks.",
+      "Demonstrate how to collaborate with different stakeholders effectively",
+      "Develop advanced skills to foster collaboration, effective communication, and conﬂict resolution within diverse networks."
+    ],
+    "source_page": 76,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  },
+  {
+    "id": "six_steps_of_value_co_creation",
+    "title": "Six Steps of Value Co-Creation",
+    "learning_objectives": [
+      "Explain the beneﬁts of co-creating value with stakeholders",
+      "Evaluate their co-creation process to address their challenges.",
+      "Develop a strategy to facilitate value co-creation"
+    ],
+    "source_page": 77,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  },
+  {
+    "id": "five_principles_of_collaboration",
+    "title": "Five Principles of Collaboration",
+    "learning_objectives": [
+      "Act as a catalyst for collaboration within their own organization and",
+      "Demonstrate how to collaborate with different stakeholders",
+      "Develop advanced skills to foster collaboration, effective"
+    ],
+    "source_page": 78,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  },
+  {
+    "id": "embodying_executive",
+    "title": "Embodying Executive",
+    "learning_objectives": [
+      "Evaluate their storytelling practices to better integrate them into leading their organization.",
+      "Expand their portfolio of stories to help them handle leadership challenges.",
+      "Enhance their storytelling approach to elevate your executive presence.",
+      "Develop actions to improve and strengthen the culture of storytelling within their organization.",
+      "Analyze cultures and leadership practices within their organization to enhance digital maturity.",
+      "Evaluate the challenges in leading a digital transformation and develop potential solutions for overcoming them.",
+      "Develop actions to strengthen their digital leadership qualities for guiding their organization through complex situations."
+    ],
+    "source_page": 79,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  },
+  {
+    "id": "executive_presence",
+    "title": "Executive Presence",
+    "learning_objectives": [
+      "Evaluate their storytelling practices to better integrate them into leading their organization.",
+      "Expand their portfolio of stories to help them handle leadership challenges.",
+      "Enhance their storytelling approach to elevate their executive presence.",
+      "Develop actions to improve and strengthen the culture of storytelling within their organization."
+    ],
+    "source_page": 80,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  },
+  {
+    "id": "leading_in_a_digital_age",
+    "title": "Leading in a Digital Age",
+    "learning_objectives": [
+      "Analyze cultures and leadership practices within their organization to enhance digital maturity.",
+      "Evaluate the challenges in leading a digital transformation and develop potential solutions for overcoming them.",
+      "Develop actions to strengthen their digital leadership qualities for guiding their organization through complex situations."
+    ],
+    "source_page": 81,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  },
+  {
+    "id": "planning_executing",
+    "title": "Planning & executing",
+    "learning_objectives": [
+      "Translate strategic vision into actionable plans and execute them to achieve measurable results.",
+      "Apply advanced techniques and methodologies to bridge the gap between strategic objectives and operational execution.",
+      "Develop the ability to orchestrate and execute strategic initiatives with precision.",
+      "Articulate the core purpose, values, and beliefs of their organization to develop strategies that drive sustainable success.",
+      "Demonstrate proﬁciency in adaptive planning methodologies to navigate dynamic business environments effectively.",
+      "Strengthen leadership capabilities by integrating strategic innovation and adaptive planning into the decision-making processes."
+    ],
+    "source_page": 82,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  },
+  {
+    "id": "learning_outcomes",
+    "title": "Learning outcomes",
+    "learning_objectives": [
+      "Articulate the core purpose,",
+      "Demonstrate proﬁciency in adaptive planning methodologies",
+      "Strengthen leadership capabilities by integrating strategic innovation"
+    ],
+    "source_page": 83,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  },
+  {
+    "id": "planning_executing_a_convincing",
+    "title": "Planning & Executing a Convincing",
+    "learning_objectives": [
+      "Translate strategic vision into actionable plans and execute them",
+      "Apply advanced techniques and methodologies to bridge the gap",
+      "Develop the ability to orchestrate and execute strategic initiatives"
+    ],
+    "source_page": 84,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  },
+  {
+    "id": "grow_develop_your",
+    "title": "Grow & Develop your",
+    "learning_objectives": [
+      "Analyze teams to identify key components contributing to their performance successes and challenges.",
+      "Evaluate team dynamics to determine the best navigation strategies.",
+      "Develop interventions for cultivating and sustaining high-performing teams.",
+      "Analyze inclusive leadership behaviors to identify key strengths and areas for growth.",
+      "Evaluate and reﬁne strategies for fostering inclusivity.",
+      "Integrate inclusive leadership practices to promote sustainable inclusion across the organization."
+    ],
+    "source_page": 85,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  },
+  {
+    "id": "team_development",
+    "title": "Team Development",
+    "learning_objectives": [
+      "Analyze teams to identify key components contributing to their performance successes and challenges.",
+      "Evaluate team dynamics to determine the best navigation strategies.",
+      "Develop interventions for cultivating and sustaining high-performing teams."
+    ],
+    "source_page": 86,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  },
+  {
+    "id": "inclusive_leadership",
+    "title": "Inclusive Leadership",
+    "learning_objectives": [
+      "Analyze inclusive leadership behaviors to identify key strengths and areas for growth.",
+      "Evaluate and reﬁne strategies for fostering inclusivity.",
+      "Integrate inclusive leadership practices to promote sustainable inclusion across the organization."
+    ],
+    "source_page": 87,
+    "default_duration_min": 180,
+    "modality": "virtual",
+    "cohorts_designed": [],
+    "cohorts_suitable": []
+  },
+  {
+    "id": "commercial_drive",
+    "title": "Commercial Drive",
+    "learning_objectives": [
+      "Build awareness on commercial competencies and your personal strengths",
+      "Develop your commercial drive and apply a positive mindset",
+      "Increase your personal inﬂuence and practice a proactive attitude"
+    ],
+    "source_page": 90,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  },
+  {
+    "id": "building_partnerships",
+    "title": "Building partnerships",
+    "learning_objectives": [
+      "Understand key trends shaping the sales and business landscape and the urgency to adapt to new realities",
+      "Cultivate a partnership mindset for mutual growth and success.",
+      "Utilize the Partnership meeting to strengthen lasting relationships, and business renewal"
+    ],
+    "source_page": 91,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  },
+  {
+    "id": "understand_your_business",
+    "title": "Understand your Business",
+    "learning_objectives": [
+      "Map the business landscape to understand your and your client’s playing ﬁeld",
+      "Apply the SWOT analysis to identify your position in the market",
+      "Use business insights to grow your relevance during client conversations"
+    ],
+    "source_page": 92,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  },
+  {
+    "id": "pipeline_management",
+    "title": "Pipeline Management",
+    "learning_objectives": [
+      "Explore the stages of the sales pipeline and how these link with your buyer’s decision-making journey.",
+      "Tailor your sales process so that you effectively guide your buyer throughout their journey.",
+      "Strategically assess and prioritize prospects in your sales pipeline to drive revenue generation."
+    ],
+    "source_page": 93,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  },
+  {
+    "id": "connecting_with_potential",
+    "title": "Connecting with Potential",
+    "learning_objectives": [
+      "Leverage access points and strategies for reaching potential clients.",
+      "Use your pitch to awaken the client’s curiosity.",
+      "Handle common objections while maintaining a positive mindset.",
+      "Practice getting an appointment with your prospect."
+    ],
+    "source_page": 94,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  },
+  {
+    "id": "leading_conversations",
+    "title": "Leading Conversations",
+    "learning_objectives": [
+      "Acquire tools to prepare your sales meetings in a structured way",
+      "Identify actions to make a positive ﬁrst impression to engage your clients",
+      "Apply strategies to steer the conversation toward your desired outcome"
+    ],
+    "source_page": 95,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  },
+  {
+    "id": "uncover_your_client_s_situation",
+    "title": "Uncover your client’s situation",
+    "learning_objectives": [
+      "Apply questioning techniques to understand the client situation",
+      "Listen actively to identify and summarize your client situation and their needs",
+      "Apply the 5 golden rules of client-centric communication"
+    ],
+    "source_page": 97,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  },
+  {
+    "id": "discovering_value",
+    "title": "Discovering value",
+    "learning_objectives": [
+      "Develop detailed client proﬁles by identifying jobs to be done, pains to be alleviated and gains to be achieved",
+      "Distinguish between the initial and the true value gap",
+      "Uncover the true value space through deep understanding of the business consequences of client challenges"
+    ],
+    "source_page": 98,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  },
+  {
+    "id": "value_propositions",
+    "title": "Value Propositions",
+    "learning_objectives": [
+      "Create your value proposition by identifying the speciﬁc value and beneﬁts that clients will receive from your solution;",
+      "Demonstrate your expertise by communicating the impact of your solution for your client",
+      "Provide strategic advice that aligns with your clients' needs."
+    ],
+    "source_page": 100,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  },
+  {
+    "id": "handling_objections",
+    "title": "Handling Objections",
+    "learning_objectives": [
+      "Explore the most common types of objections and their underlying reasons .",
+      "Apply objection-handling techniques and strengthen your relationship with the prospect.",
+      "Reframe objections as opportunities and steer the conversation accordingly."
+    ],
+    "source_page": 101,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  },
+  {
+    "id": "negotiation",
+    "title": "Negotiation",
+    "learning_objectives": [
+      "Discover the importance of win-win as the outcome of the negotiation",
+      "Develop strategies for preparing a negotiation",
+      "Apply techniques for negotiating effectively"
+    ],
+    "source_page": 102,
+    "default_duration_min": 180,
+    "modality": "virtual",
+    "cohorts_designed": [
+      "commercial"
+    ],
+    "cohorts_suitable": [
+      "commercial"
+    ]
+  },
+  {
+    "id": "advanced_negotiation",
+    "title": "Advanced Negotiation",
+    "learning_objectives": [
+      "Discover the dynamics of group negotiations",
+      "Develop advanced negotiation techniques",
+      "Apply different techniques to inﬂuence various stakeholders in group negotiations"
+    ],
+    "source_page": 103,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  },
+  {
+    "id": "close_the_deal",
+    "title": "Close the Deal",
+    "learning_objectives": [
+      "Approach each connection with your clients as a concrete step forward in the closing",
+      "Tailor your closing techniques to match the needs of your clients and the stage of the",
+      "Customize your closing approach successfully in both face-to-face and digital"
+    ],
+    "source_page": 104,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  },
+  {
+    "id": "building_trust_with_clients",
+    "title": "Building Trust with Clients",
+    "learning_objectives": [
+      "Recognize the different layers of trust in order to build strong client relationships",
+      "Build sustainable relationships",
+      "Create equal partnerships with an assertive attitude"
+    ],
+    "source_page": 105,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  },
+  {
+    "id": "networking_lobbying",
+    "title": "Networking & Lobbying",
+    "learning_objectives": [
+      "Analyze your stakeholders to strategically prepare for networking & lobbying.",
+      "Determine your strategy to approach new stakeholders or strengthen the relationship with important stakeholders.",
+      "Understand how to activate the right stakeholders to increase your inﬂuence."
+    ],
+    "source_page": 106,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  },
+  {
+    "id": "difficult_client_conversations",
+    "title": "Difficult Client Conversations",
+    "learning_objectives": [
+      "Address client concerns or complaints in a way which strengthens your relationship",
+      "Deliver difﬁcult messages to your clients with care",
+      "Embed commitment and consideration to promote a positive outcome of a difﬁcult client conversation"
+    ],
+    "source_page": 107,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  },
+  {
+    "id": "insight_led_selling_1",
+    "title": "Insight-led Selling 1",
+    "learning_objectives": [
+      "Explain the Purpose and Power of Insight-Led Selling",
+      "Apply the Teach, Tailor, Take Control Framework",
+      "Construct and Deliver Insight-Led Conversations"
+    ],
+    "source_page": 109,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  },
+  {
+    "id": "insight_led_selling_2",
+    "title": "Insight-led Selling 2",
+    "learning_objectives": [
+      "Apply insight-led value selling techniques to reframe customer thinking and create constructive tension",
+      "Leverage account intelligence, and real customer data to elevate your insight-led value selling skills",
+      "Develop a structured action plan that leverages peer insights to drive actual sales &"
+    ],
+    "source_page": 110,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  },
+  {
+    "id": "provide_direction_engage_your_sales_team",
+    "title": "Provide Direction & Engage your Sales Team",
+    "learning_objectives": [
+      "My role as sales leader: drive alignment, execution & renewal",
+      "Essentials of effective sales leadership",
+      "Involve your sales team and boost engagement: delegate & motivate",
+      "Use the power of questions and active listening"
+    ],
+    "source_page": 112,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  },
+  {
+    "id": "manage_sales_performance",
+    "title": "Manage Sales Performance",
+    "learning_objectives": [
+      "Cascade the sales strategy & set individual targets",
+      "Set focus, announce decisions & obtain commitment",
+      "Control to praise - and drive the sales performance",
+      "Balance the directive & the participative leadership style"
+    ],
+    "source_page": 113,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  },
+  {
+    "id": "stimulate_growth",
+    "title": "Stimulate Growth",
+    "learning_objectives": [
+      "Support your sales reps to capitalize their talent & sweetspot",
+      "Conduct 1-1 sessions & performance meetings",
+      "Provide feedback & coach sales reps to success",
+      "Support sales people to get back on track"
+    ],
+    "source_page": 114,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  },
+  {
+    "id": "coach_people_on_the_job",
+    "title": "Coach People on the Job",
+    "learning_objectives": [
+      "Consciously switch from the role of an expert to the role of a coach",
+      "Prepare, conduct & debrief joint sales meetings",
+      "Praise the effort & support your people to grow",
+      "Challenge & stretch your sales team to focus on customer value"
+    ],
+    "source_page": 115,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  },
+  {
+    "id": "deal_with_turbulences",
+    "title": "Deal with Turbulences",
+    "learning_objectives": [
+      "Address challenging conversations with a team member",
+      "Decline a request in a constructive way",
+      "Demonstrate effective conﬂict handling by co-developing a solution",
+      "Realign undesired behavior in your team"
+    ],
+    "source_page": 116,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  },
+  {
+    "id": "maximize_adaptability",
+    "title": "Maximize Adaptability",
+    "learning_objectives": [
+      "Communicate messages effectively and in a way that creates commitment and clarity",
+      "Support your team members during times of change",
+      "Identify the real need in order to offer the best solution",
+      "Develop strategies for inﬂuencing upwards and getting buy-in"
+    ],
+    "source_page": 117,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  },
+  {
+    "id": "help_your_team_win_large_deals",
+    "title": "Help your Team win Large Deals",
+    "learning_objectives": [
+      "Use the negotiation matrix to prepare for maximum results",
+      "Practice negotiations & help your team to close the deal",
+      "How to ensure my team is focussing on value",
+      "Convince in a multi-stakeholder setting, and master group dynamics"
+    ],
+    "source_page": 118,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  },
+  {
+    "id": "renew_business_and_strengthen_your_results",
+    "title": "Renew Business and Strengthen your Results",
+    "learning_objectives": [
+      "Proactively steer business renewal – the partnership meeting",
+      "Develop your sales team in a strength-based way",
+      "Team supervision with own cases",
+      "Group feedback session, outlook & program closing"
+    ],
+    "source_page": 119,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  },
+  {
+    "id": "kick_off",
+    "title": "Kick Off",
+    "learning_objectives": [
+      "Discover the ﬂow and activities included in your learning journey",
+      "Familiarize yourself with the \"rules of the game\" to ensure a smooth experience"
+    ],
+    "source_page": 120,
+    "default_duration_min": 180,
+    "modality": "virtual"
+  }
+]

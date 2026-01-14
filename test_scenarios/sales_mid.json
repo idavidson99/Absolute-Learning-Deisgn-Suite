@@ -1,0 +1,68 @@
+{
+  "turns": [
+    {
+      "role": "assistant",
+      "text": "Welcome.\n\nWhat prompted you to explore a learning solution, and what problem are you hoping it will help address?",
+      "meta": {
+        "source": "system"
+      }
+    },
+    {
+      "role": "user",
+      "text": "Sales team missed targets by 20% each quarter."
+    },
+    {
+      "role": "assistant",
+      "text": "What impact is this having on the business (revenue, morale, customers)?",
+      "meta": {
+        "source": "llm",
+        "focus_dimension": "business_impact",
+        "question_id": "impact"
+      }
+    }
+  ],
+  "facts": {
+    "business_problem": [
+      "Sales team missed targets by ~20% each quarter."
+    ],
+    "business_impact": [
+      "Revenue down; commissions missed; morale lower; stress rising."
+    ],
+    "target_audience": [],
+    "performance_gaps": [],
+    "root_causes": [],
+    "constraints": [],
+    "learning_suitability": [],
+    "non_learning_contributors": []
+  },
+  "confidence": {
+    "business_problem": 85,
+    "business_impact": 60,
+    "target_audience": 0,
+    "performance_gaps": 0,
+    "root_causes": 0,
+    "constraints": 0,
+    "learning_suitability": 0,
+    "non_learning_contributors": 0
+  },
+  "status": {
+    "business_problem": "done",
+    "business_impact": "in_progress",
+    "target_audience": "not_started",
+    "performance_gaps": "not_started",
+    "root_causes": "not_started",
+    "constraints": "not_started",
+    "learning_suitability": "not_started",
+    "non_learning_contributors": "not_started"
+  },
+  "focus_dimension": "business_impact",
+  "asked_questions": [],
+  "errors": 0,
+  "used_fallback": false,
+  "llm_ok": true,
+  "last_error": "",
+  "question_source": "",
+  "closure_stage": "",
+  "closure_corrections": [],
+  "final_json": null
+}

@@ -1,0 +1,123 @@
+{% extends "base.html" %}
+{% set active_page = 'chat' %}
+
+{% block title %}Learning Requirements — Chat{% endblock %}
+{% block header_title %}Capture business requirements{% endblock %}
+{% block header_subtitle %}before designing learning{% endblock %}
+
+{% block content %}
+<div class="page-chat">
+
+<section class="hero">
+  <div class="hero-inner">
+    <div>
+      <div class="kicker">Learning requirements diagnostic</div>
+      <h1>Capture business requirements<br><span class="muted">before designing learning</span></h1>
+    </div>
+    <div class="hero-actions">
+      <a class="btn btn-ghost" href="{{ url_for('align', sid=session_id) }}">View Summary</a>
+      <a class="btn" href="{{ url_for('output', sid=session_id) }}">Output</a>
+    </div>
+  </div>
+</section>
+
+<section class="card glass">
+  <div class="card-head">
+    <div>
+      <div class="card-title">Alignment Summary</div>
+      <div class="card-sub">Live progress across diagnostic dimensions.</div>
+    </div>
+  </div>
+
+  <div class="tiles">
+    {% for d in view_state.dimensions_order %}
+      {% set dim = view_state.dimensions[d] %}
+      <div class="tile">
+        <div class="tile-top">
+          <div class="tile-label">{{ dim.label }}</div>
+          <div class="tile-percent">{{ dim.percent }}%</div>
+        </div>
+        <div class="progress">
+          <div class="progress-bar" style="width: {{ dim.percent }}%"></div>
+        </div>
+        <div class="tile-foot">
+          <span class="pill {{ dim.status }}">{{ dim.status.replace('_',' ') }}</span>
+          <span class="tiny">{% if dim.latest_fact %}Updated{% else %}Not started{% endif %}</span>
+        </div>
+      </div>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="grid-2 chat-grid">
+  <div class="card glass chat-card">
+    <div class="card-head">
+      <div class="card-title">Chat</div>
+      <div class="card-sub">Answer the questions. We’ll synthesise requirements as we go.</div>
+    </div>
+
+    <div class="chat-log" id="chatLog">
+      {% for turn in render_turns %}
+        <div class="msg {% if turn.role == 'assistant' %}msg-assistant{% else %}msg-user{% endif %}">
+          <div class="bubble">
+            {{ turn.html|safe }}
+          </div>
+        </div>
+      {% endfor %}
+    </div>
+
+    <div id="thinking-indicator" class="thinking" style="display:none;">
+      <div class="spinner"></div>
+      <div>GPT is thinking…</div>
+    </div>
+
+    <form id="chat-form" class="chat-form" method="post" action="{{ url_for('requirements_chat', sid=session_id) }}">
+      <textarea name="user_text" rows="2" placeholder="Type your message…" required></textarea>
+      <button id="send-button" class="btn" type="submit">Send</button>
+    </form>
+  </div>
+
+  <div class="card glass status-card">
+    <div class="card-head">
+      <div class="card-title">Session status</div>
+      <div class="card-sub">Confidence and diagnostics debugging.</div>
+    </div>
+
+    <div class="status-panel">
+      <div class="status-row">
+        <span class="status-dot {% if view_state.debug.llm_ok %}ok{% else %}warn{% endif %}"></span>
+        <div class="status-text">
+          <div class="status-k">LLM status</div>
+          <div class="status-v">{% if view_state.debug.llm_ok %}OK{% else %}Fallback / not available{% endif %}</div>
+        </div>
+      </div>
+
+      <div class="status-row">
+        <span class="status-dot"></span>
+        <div class="status-text">
+          <div class="status-k">Source</div>
+          <div class="status-v">{{ view_state.debug.question_source or "n/a" }}</div>
+        </div>
+      </div>
+
+      {% if view_state.debug.last_error %}
+      <div class="callout warn">
+        <div class="callout-title">Last error</div>
+        <div class="callout-body">{{ view_state.debug.last_error }}</div>
+      </div>
+      {% endif %}
+
+      <div class="preview">
+        <div class="preview-img"></div>
+      </div>
+
+      <div class="tiny muted">
+        Tip: Use “Summary &amp; Alignment” to review and correct before generating the final output.
+      </div>
+    </div>
+  </div>
+</section>
+
+<script src="{{ url_for('static', filename='thinking.js') }}"></script>
+</div>
+{% endblock %}

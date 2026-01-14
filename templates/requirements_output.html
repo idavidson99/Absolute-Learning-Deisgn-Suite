@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% set active_page = 'output' %}
+
+{% block title %}Learning Requirements — Output{% endblock %}
+{% block header_title %}Output{% endblock %}
+{% block header_subtitle %}Final structured JSON for downstream use{% endblock %}
+
+{% block content %}
+
+<section class="card glass">
+  <div class="card-head">
+    <div>
+      <div class="card-title">Final JSON</div>
+      <div class="card-sub">Copy/paste this into your downstream workflow.</div>
+    </div>
+    <div class="card-actions">
+      <a class="btn btn-ghost" href="{{ url_for('requirements_chat', sid=session_id) }}">Back to chat</a>
+      <a class="btn btn-ghost" href="{{ url_for('align', sid=session_id) }}">Back to alignment</a>
+      <button class="btn" type="button" onclick="copyJson()">Copy</button>
+    </div>
+  </div>
+
+  <pre id="jsonBox" class="code">{{ final_json | tojson(indent=2) }}</pre>
+
+  <div id="copyToast" class="toast" style="display:none;">Copied to clipboard</div>
+</section>
+
+<script>
+function copyJson() {
+  const el = document.getElementById('jsonBox');
+  const txt = el ? el.innerText : '';
+  if (!txt) return;
+
+  navigator.clipboard.writeText(txt).then(() => {
+    const t = document.getElementById('copyToast');
+    if (!t) return;
+    t.style.display = 'block';
+    setTimeout(() => { t.style.display = 'none'; }, 1200);
+  }).catch(() => {});
+}
+</script>
+
+{% endblock %}

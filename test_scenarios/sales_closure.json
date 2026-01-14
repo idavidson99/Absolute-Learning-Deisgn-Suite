@@ -1,0 +1,78 @@
+{
+  "turns": [
+    {
+      "role": "assistant",
+      "text": "Welcome.\n\nWhat prompted you to explore a learning solution, and what problem are you hoping it will help address?",
+      "meta": {
+        "source": "system"
+      }
+    },
+    {
+      "role": "user",
+      "text": "Sales team missed targets by 20% each quarter."
+    },
+    {
+      "role": "assistant",
+      "text": "Thanks \u2014 I think we\u2019ve captured enough to summarise. Anything I\u2019ve missed?",
+      "meta": {
+        "source": "system",
+        "focus_dimension": "closure"
+      }
+    }
+  ],
+  "facts": {
+    "business_problem": [
+      "Conversion rate is ~10% vs expected 25\u201330%.",
+      "Team struggles to adapt pitch to customer context; stays product-centric."
+    ],
+    "business_impact": [
+      "Revenue shortfall, morale drops due to commission loss, increased leadership pressure; jobs at risk."
+    ],
+    "target_audience": [
+      "50 global new-business sales reps, tenure 6 months\u20135 years, team formed ~12 months."
+    ],
+    "performance_gaps": [
+      "Cannot articulate value in customer terms; cannot pivot when challenged; loses deals to competitors."
+    ],
+    "root_causes": [
+      "Insufficient preparation; weak discovery; limited understanding of customer business problems; inconsistent coaching."
+    ],
+    "constraints": [
+      "Manager bandwidth (50 direct reports globally) limits pre-call coaching; mostly online."
+    ],
+    "learning_suitability": [],
+    "non_learning_contributors": [
+      "Motivation/effort inconsistent; manager time constraint."
+    ]
+  },
+  "confidence": {
+    "business_problem": 85,
+    "business_impact": 85,
+    "target_audience": 85,
+    "performance_gaps": 85,
+    "root_causes": 85,
+    "constraints": 85,
+    "learning_suitability": 0,
+    "non_learning_contributors": 85
+  },
+  "status": {
+    "business_problem": "done",
+    "business_impact": "done",
+    "target_audience": "done",
+    "performance_gaps": "done",
+    "root_causes": "done",
+    "constraints": "done",
+    "learning_suitability": "not_started",
+    "non_learning_contributors": "done"
+  },
+  "focus_dimension": "closure",
+  "asked_questions": [],
+  "errors": 0,
+  "used_fallback": false,
+  "llm_ok": true,
+  "last_error": "",
+  "question_source": "",
+  "closure_stage": "awaiting_corrections",
+  "closure_corrections": [],
+  "final_json": null
+}

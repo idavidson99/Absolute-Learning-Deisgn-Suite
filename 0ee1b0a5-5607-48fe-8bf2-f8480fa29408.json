@@ -1,0 +1,57 @@
+{
+  "session_id": "0ee1b0a5-5607-48fe-8bf2-f8480fa29408",
+  "created_at": 1768212495,
+  "turns": [
+    {
+      "role": "assistant",
+      "text": "Welcome.\n\nThis tool helps you clarify the real business challenge behind a learning request — before any training is designed.\n\nOver a short conversation, we will:\n• Understand the business problem you’re trying to solve\n• Identify what’s happening in day‑to‑day performance\n• Separate learning needs from non‑learning contributors (process, incentives, tools, leadership, etc.)\n\nI’ll ask focused follow‑up questions based on your responses. There are no “right” answers — accuracy matters more than polish.\n\nAt the end, I’ll summarise my understanding and ask one final question:\nAnything I’ve missed?\n\nOnly after you confirm the summary will the requirements output be generated.\n",
+      "meta": {
+        "source": "system"
+      }
+    }
+  ],
+  "facts": {
+    "business_problem": [],
+    "business_impact": [],
+    "target_audience": [],
+    "performance_gaps": [],
+    "root_causes": [],
+    "constraints": [],
+    "learning_suitability": [],
+    "non_learning_contributors": []
+  },
+  "confidence": {
+    "business_problem": 0,
+    "business_impact": 0,
+    "target_audience": 0,
+    "performance_gaps": 0,
+    "root_causes": 0,
+    "constraints": 0,
+    "learning_suitability": 100,
+    "non_learning_contributors": 0
+  },
+  "status": {
+    "business_problem": "in_progress",
+    "business_impact": "in_progress",
+    "target_audience": "in_progress",
+    "performance_gaps": "in_progress",
+    "root_causes": "in_progress",
+    "constraints": "in_progress",
+    "learning_suitability": "done",
+    "non_learning_contributors": "in_progress"
+  },
+  "focus_dimension": "business_problem",
+  "last_question": {
+    "text": "",
+    "dimension": ""
+  },
+  "asked_questions": [],
+  "errors": 0,
+  "used_fallback": false,
+  "llm_ok": true,
+  "last_error": "",
+  "question_source": "llm",
+  "closure_stage": "diagnosing",
+  "final_json": null,
+  "closure_corrections": []
+}

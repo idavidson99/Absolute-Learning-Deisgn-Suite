@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% set active_page = 'chat' %}
+
+{% block title %}Learning Requirements — Guided Start{% endblock %}
+{% block header_title %}Guided diagnostic{% endblock %}
+{% block header_subtitle %}Start with context{% endblock %}
+
+{% block content %}
+<div class="page">
+  <div class="header">
+    <div class="kicker">Step 1 of 1</div>
+    <h1 class="title">What prompted this initiative?</h1>
+    <p class="subtitle">What’s not working as expected? What feels risky, slow, inconsistent, or underperforming?</p>
+  </div>
+
+  <form class="card glass" method="post" action="{{ url_for('requirements_path_a') }}">
+    <div style="padding: 18px;">
+      <textarea name="initial_context" rows="6" class="input" placeholder="Type your response…"></textarea>
+      <div style="display:flex; gap:12px; margin-top:14px; justify-content:flex-end;">
+        <a class="btn btn-ghost" href="{{ url_for('requirements_start') }}">Back</a>
+        <button class="btn" type="submit">Continue</button>
+      </div>
+    </div>
+  </form>
+</div>
+{% endblock %}

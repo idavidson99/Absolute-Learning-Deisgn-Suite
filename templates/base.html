@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>{% block title %}Learning Design Suite{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  {% block extra_head %}{% endblock %}
+</head>
+<body>
+  <div class="bg"></div>
+
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">
+          <img src="{{ url_for('static', filename='als_logo.png') }}" alt="Absolute Learning Services">
+        </div>
+        <div class="brand-text">
+          <div class="brand-name">Absolute</div>
+          <div class="brand-sub">Learning Services</div>
+        </div>
+      </div>
+
+      <div class="sidebar-title">
+        <div class="sidebar-h1">Learning<br>Design<br>Suite</div>
+        <div class="sidebar-h2">Diagnose requirements or design a programme.</div>
+      </div>
+
+      <nav class="nav">
+        <a class="nav-item {% if active_page == 'home' %}active{% endif %}" href="{{ url_for('landing') }}">
+          <span class="nav-dot"></span>
+          <span>Home</span>
+        </a>
+
+        <a class="nav-item {% if active_page in ['chat','align','output','test'] %}active{% endif %}" href="{{ url_for('requirements_chat') }}">
+          <span class="nav-dot"></span>
+          <span>Requirements</span>
+        </a>
+
+        <a class="nav-item {% if active_page in ['designer_intake','designer_result'] %}active{% endif %}" href="{{ url_for('designer_intake') }}">
+          <span class="nav-dot"></span>
+          <span>Learning Design</span>
+        </a>
+
+        <a class="nav-item {% if active_page == 'test' %}active{% endif %}" href="{{ url_for('test_harness') }}">
+          <span class="nav-dot"></span>
+          <span>Test Harness</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">LEARNING. ELEVATED.</div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="topbar-left">
+          <div class="app-title">{% block header_title %}Capture business requirements{% endblock %}</div>
+          <div class="app-subtitle">{% block header_subtitle %}before designing learning{% endblock %}</div>
+        </div>
+
+        <div class="topbar-right">
+          <div class="session-pill" title="Session ID">{{ session_id|default('') }}</div>
+          <a class="btn btn-ghost" href="{{ url_for('new_requirements_session') }}">New Diagnostic</a>
+        </div>
+      </header>
+
+      <div class="content">
+        {% block content %}{% endblock %}
+      </div>
+    </main>
+  </div>
+</body>
+</html>

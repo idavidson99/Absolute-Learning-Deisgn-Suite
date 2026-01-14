@@ -1,0 +1,284 @@
+{% extends "base.html" %}
+{% set active_page = 'designer_result' %}
+
+{% block title %}Learner Journey{% endblock %}
+
+{% block extra_head %}
+  <link rel="stylesheet" href="{{ url_for('static', filename='designer/designer.css') }}">
+{% endblock %}
+
+{% block header_title %}Learning Designer{% endblock %}
+{% block header_subtitle %}Learner journey and refinement{% endblock %}
+
+{% block content %}
+  <div class="page">
+    <section class="card">
+      <div class="summary-row">
+        <div class="summary-text">
+          <div class="muted">Modules: {{ program.modules|length }} • Circles: {{ (program.circles_after_steps or [])|length }} • Estimated cost: <strong>€{{ program.estimated_cost_eur }}</strong></div>
+        </div>
+        <div class="summary-actions">
+          <a class="btn" href="{{ url_for('designer_download_pptx') }}">Download PowerPoint</a>
+          <a class="btn secondary" href="{{ url_for('designer_download_png') }}">Download PNG</a>
+          <a class="btn secondary" href="{{ url_for('designer_intake') }}">Back to intake</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-header">
+        <h2>Commentary</h2>
+        <p class="muted">Why these modules, why this spacing, and where Circles add value.</p>
+      </div>
+
+      <div class="stack">
+        <h3>Why these modules?</h3>
+        <p>{{ program.commentary.why_modules }}</p>
+
+        <h3>Red thread</h3>
+        <p>{{ program.commentary.red_thread }}</p>
+
+        <h3>Spacing between modules</h3>
+        <p>{{ program.commentary.spacing }}</p>
+
+        <h3>Circles (optional)</h3>
+        <p>{{ program.commentary.circles }}</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-header">
+        <h2>Graphical output</h2>
+        <p class="muted">Saved locally to: <strong>static/designer/program_map.png</strong></p>
+      </div>
+
+      <div class="image-frame">
+        <img class="program-image" src="{{ url_for('static', filename='designer/program_map.png') }}?cb={{ created }}" alt="Learner Journey map" />
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-header">
+        <h2>Refine this journey</h2>
+        <p class="muted">Adjust module sequence, add/remove Circles, or ask GPT to refine.</p>
+      </div>
+
+      <form action="{{ url_for('designer_refine_with_gpt') }}" method="post" class="refine-gpt">
+        <div class="field">
+          <label>Refine with GPT (optional)</label>
+          <textarea name="refine_notes" rows="3" placeholder="e.g., add more depth; make it shorter; add circles after the hardest modules; focus more on coaching.">{{ intake.refinement_notes or '' }}</textarea>
+          <div class="actions">
+            <button class="btn secondary" type="submit">Rebuild using feedback</button>
+          </div>
+        </div>
+      </form>
+
+      <form action="{{ url_for('designer_apply_selection') }}" method="post" class="refine-manual">
+        <div class="listgrid">
+          <div class="field">
+            <label>Available modules (click to view details)</label>
+            <select size="12" id="availableList">
+              {% for m in available_modules %}
+                <option value="{{ m.id }}">{{ m.title }}</option>
+              {% endfor %}
+            </select>
+          </div>
+
+          <div class="list-controls">
+            <button class="btn secondary" type="button" id="addBtn">Add →</button>
+            <button class="btn secondary" type="button" id="removeBtn">← Remove</button>
+            <div class="spacer"></div>
+            <button class="btn secondary" type="button" id="upBtn">Move up</button>
+            <button class="btn secondary" type="button" id="downBtn">Move down</button>
+          </div>
+
+          <div class="field">
+            <label>Selected journey (order matters)</label>
+            <select size="12" id="selectedList">
+              {% for m in program.modules %}
+                <option value="{{ m.id }}">{{ m.title }}</option>
+              {% endfor %}
+            </select>
+          </div>
+        </div>
+
+        <div class="field module-detail-wrap">
+          <label>Module details</label>
+          <div class="module-detail" id="moduleDetail">
+            <div class="muted">Click a module in the left list to preview objectives and the slide.</div>
+          </div>
+        </div>
+
+        <hr class="section-divider" />
+        <div class="section-subtitle">Circles</div>
+        <div class="field">
+          <label>Circles (optional) — add after a step</label>
+          <div class="circle-row">
+            <select name="circle_add_step" id="circleAddStep">
+              {% for i in range(1, program.modules|length + 1) %}
+                <option value="{{ i }}">After step {{ i }}</option>
+              {% endfor %}
+            </select>
+            <button class="btn secondary" type="button" id="addCircleBtn">Add Circle</button>
+          </div>
+
+          <div class="field">
+            <label>Circles currently added</label>
+            <div id="circlesList" class="chips"></div>
+          </div>
+        </div>
+
+        <div id="hiddenFields"></div>
+
+        <div class="actions">
+          <button class="btn" type="submit">Apply changes</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="card">
+      <div class="card-header">
+        <h2>Reverse validation</h2>
+        <p class="muted">How selected learning objectives map back to your needs and what extra value the journey provides.</p>
+      </div>
+
+      <div class="stack">
+        <h3>How it meets your needs</h3>
+        <p>{{ program.commentary.reverse_validation.how_it_meets_needs }}</p>
+
+        <h3>Additional value</h3>
+        <p>{{ program.commentary.reverse_validation.extra_value }}</p>
+
+        <h3>Gaps / risks</h3>
+        <p>{{ program.commentary.reverse_validation.gaps_or_risks }}</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-header">
+        <h2>Raw output (debug)</h2>
+      </div>
+      <pre class="code">{{ program | tojson(indent=2) }}</pre>
+    </section>
+  </div>
+
+  <script>
+    // Preview cache injected from server
+    const modulePreviews = {{ module_previews | tojson }};
+
+    const available = document.getElementById("availableList");
+    const selected = document.getElementById("selectedList");
+    const hiddenFields = document.getElementById("hiddenFields");
+    const detail = document.getElementById("moduleDetail");
+
+    async function showDetails(moduleId){
+      try{
+        const r = await fetch(`{{ url_for('designer_module_details', module_id='__ID__') }}`.replace('__ID__', moduleId));
+        const data = await r.json();
+        if(data.error){ return; }
+
+        const objs = (data.learning_objectives || []).map(x => `<li>${escapeHtml(x)}</li>`).join("");
+        const img = modulePreviews[moduleId] ? `<img class="preview" src="${modulePreviews[moduleId]}?cb={{ created }}" alt="Slide preview" />` : "";
+        const desc = data.description ? `<p class="muted">${escapeHtml(data.description)}</p>` : "";
+
+        detail.innerHTML = `
+          <div class="detail-title">${escapeHtml(data.title || "")}</div>
+          ${desc}
+          <div class="detail-sub">Learning objectives</div>
+          <ul class="detail-list">${objs}</ul>
+          ${img ? `<div class="detail-sub">Slide preview</div>${img}` : `<div class="muted">No slide preview available for this module yet.</div>`}
+        `;
+      }catch(e){}
+    }
+
+    function escapeHtml(s){
+      return (s||"")
+        .replaceAll("&","&amp;")
+        .replaceAll("<","&lt;")
+        .replaceAll(">","&gt;")
+        .replaceAll('"',"&quot;");
+    }
+
+    function moveOption(list, delta){
+      const i = list.selectedIndex;
+      if(i < 0) return;
+      const j = i + delta;
+      if(j < 0 || j >= list.options.length) return;
+      const opt = list.options[i];
+      list.remove(i);
+      list.add(opt, j);
+      list.selectedIndex = j;
+    }
+
+    function addSelected(from, to){
+      const opt = from.options[from.selectedIndex];
+      if(!opt) return;
+      to.add(new Option(opt.text, opt.value));
+      from.remove(from.selectedIndex);
+    }
+
+    function removeSelected(from, to){
+      const opt = from.options[from.selectedIndex];
+      if(!opt) return;
+      to.add(new Option(opt.text, opt.value));
+      from.remove(from.selectedIndex);
+    }
+
+    document.getElementById("addBtn").addEventListener("click", () => addSelected(available, selected));
+    document.getElementById("removeBtn").addEventListener("click", () => removeSelected(selected, available));
+    document.getElementById("upBtn").addEventListener("click", () => moveOption(selected, -1));
+    document.getElementById("downBtn").addEventListener("click", () => moveOption(selected, 1));
+
+    available.addEventListener("change", () => {
+      const id = available.value;
+      if(id){ showDetails(id); }
+    });
+
+    // Circles
+    let circlesAfter = ({{ (program.circles_after_steps or []) | tojson }}).slice();
+    const circlesList = document.getElementById("circlesList");
+    const circleAddStep = document.getElementById("circleAddStep");
+
+    function renderCircles(){
+      circlesList.innerHTML = "";
+      circlesAfter.sort((a,b)=>a-b);
+      circlesAfter.forEach((step) => {
+        const chip = document.createElement("button");
+        chip.type = "button";
+        chip.className = "chip";
+        chip.textContent = `After step ${step} ✕`;
+        chip.addEventListener("click", () => {
+          circlesAfter = circlesAfter.filter(x => x !== step);
+          renderCircles();
+        });
+        circlesList.appendChild(chip);
+      });
+    }
+    renderCircles();
+
+    document.getElementById("addCircleBtn").addEventListener("click", () => {
+      const v = parseInt(circleAddStep.value, 10);
+      if(!circlesAfter.includes(v)) circlesAfter.push(v);
+      renderCircles();
+    });
+
+    // Before submit, populate hidden fields
+    document.querySelector("form.refine-manual").addEventListener("submit", () => {
+      hiddenFields.innerHTML = "";
+      [...selected.options].forEach(opt => {
+        const i = document.createElement("input");
+        i.type = "hidden";
+        i.name = "selected_ids[]";
+        i.value = opt.value;
+        hiddenFields.appendChild(i);
+      });
+      circlesAfter.forEach(step => {
+        const i = document.createElement("input");
+        i.type = "hidden";
+        i.name = "circle_after[]";
+        i.value = step;
+        hiddenFields.appendChild(i);
+      });
+    });
+  </script>
+{% endblock %}

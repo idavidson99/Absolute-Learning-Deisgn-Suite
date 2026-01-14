@@ -1,0 +1,185 @@
+{
+  "session_id": "13a9ef12-76b1-4bc9-b556-40caed084728",
+  "generated_at": null,
+  "insights": {
+    "business_problem": {
+      "synopsis": "You are experiencing a material performance shortfall against the required commercial outcome. This appears to be driven by inconsistent value articulation, insufficient discovery to understand customer context, limited ability to adapt the pitch when challenged.",
+      "insight": "In our experience, this pattern is common when teams are operating with a product-led script rather than a customer-led conversation. When confidence and shared practice are still forming, individuals revert to familiar messaging instead of adapting to customer context.",
+      "reassurance": "This is solvable: once expectations, a repeatable conversation structure, and coaching routines are in place, performance typically improves quickly."
+    },
+    "business_impact": {
+      "synopsis": "The shortfall is affecting commission and perceived earnings potential. It is also creating pressure on confidence and morale, which can further depress performance. There is also perceived organisational risk if performance does not recover.",
+      "insight": "When targets are consistently missed, the secondary effects (stress, reduced confidence, and short-term firefighting) can further depress performance. Stabilising the core performance behaviours often helps the broader environment recover."
+    },
+    "target_audience": {
+      "synopsis": "The primary audience is a sales population of roughly 50 people. The group is distributed across roughly 15 countries, which creates variability in context and support. There is meaningful variation in tenure and confidence, which affects how consistently the desired behaviours can be applied.",
+      "insight": "Audience variability (tenure, confidence, role expectations) matters: newer sellers often need structure and examples, while experienced sellers need targeted feedback and refinement."
+    },
+    "performance_gaps": {
+      "synopsis": "The evidence suggests several observable gaps: pre-call preparation is inconsistent, discovery is not consistently used to understand customer needs, value is not consistently articulated in the customer's terms, sellers revert to a standard script when challenged.",
+      "insight": "Performance gaps are most actionable when translated into observable behaviours (what people do differently in calls, preparation, and follow-up) rather than generic capability labels."
+    },
+    "root_causes": {
+      "synopsis": "This appears to be driven by limited shared understanding of customer value, insufficient practice and feedback on adapting messaging, limited coaching bandwidth to reinforce behaviours.",
+      "insight": "Root causes typically cluster into three buckets: capability (know-how), environment (systems/process/incentives), and expectation/coaching (what is reinforced day to day)."
+    },
+    "constraints": {
+      "synopsis": "Time and bandwidth constraints will limit what can be done through heavy facilitation. Span of control (e.g., high number of direct reports) reduces the feasibility of intensive 1:1 coaching. Geographical distribution will require approaches that work across time zones and local contexts.",
+      "insight": "Constraints are important design inputs: if manager time is limited, solutions must rely on simple routines and job-embedded practice rather than heavy facilitation."
+    },
+    "non_learning_contributors": {
+      "synopsis": "A key non-learning contributor is limited coaching capacity (time/span of control). Incentives/targets may be shaping behaviours; training alone is unlikely to resolve this if misaligned.",
+      "insight": "Non-learning contributors are those that training alone will not fix (e.g., time/bandwidth, tools/processes, incentives, lead quality). Where these are present, they should be addressed in parallel so learning is not used to compensate for structural issues."
+    },
+    "learning_suitability": {
+      "synopsis": "Based on the evidence, training is most likely to help by strengthening a small number of repeatable sales behaviours and capability areas.",
+      "insight": "We recommend focusing on capability areas that directly change what happens in real sales conversations: discovery, value articulation, and adapting messaging to customer context.",
+      "capability_areas": [
+        "Translate product capabilities into customer-specific value (reframing and positioning).",
+        "Tailor sales conversations to different customer contexts (avoid script-only pitching).",
+        "Consultative discovery: asking questions to understand the customer’s business and problems.",
+        "Active listening and probing to surface and validate customer needs.",
+        "Structured meeting preparation: clarifying customer intent, hypotheses, and desired outcomes."
+      ],
+      "behavioural_indicators": [
+        "Reps ask purposeful discovery questions before presenting a solution.",
+        "Reps reflect back the customer problem and confirm understanding before pitching.",
+        "Reps translate features into customer outcomes (value framed in the customer's language).",
+        "Pitch is adapted to stakeholder priorities rather than delivered as a fixed script.",
+        "Each call has a simple pre-call plan (hypothesis, desired outcome, next step).",
+        "When challenged, reps link back to customer value rather than reverting to product detail."
+      ]
+    }
+  },
+  "evidence": {
+    "business_problem": [
+      "Sales team missed targets by 20% each quarter.",
+      "they are struggling to understand the value of our product to the customers and as soon as their standard sales pitch is challenged they cont adjust to realign customer expectation with the product value to drive the sale through. For ex...",
+      "all 50 sales people are well below their targets and facing these challenges. They are a mixture of tenures from 6 months to 5 years sales experience and as a team we are relatively new we have been together for 12 months. Our focus is t...",
+      "currently our conversion rate from opportunity to contract is around 10%, I would expect it to be around 30%. If we hit these numbers we would hit our target.  Ideal performance will be each sales person prepare a sales pitch deck for ea..."
+    ],
+    "business_impact": [
+      "sales team are not getting their commissions which lowers morale, pressure builds on me to deliver results which increases stress. The office is a less fun environment. Also jobs are at risk if this carries on, as a company we are resour...",
+      "they are struggling to understand the value of our product to the customers and as soon as their standard sales pitch is challenged they cont adjust to realign customer expectation with the product value to drive the sale through. For ex...",
+      "I don't think they are preparing properly for meetings so they just give a standard sales pitch rather than adapting it to specific client needs. I think this is because they do not understand customer value and what that means so just p...",
+      "Yes, during a the example meeting I gave above with the hospital, the client asked why the sales person kept talking about clothes rails and the sales person said \"because thats what the product was designed for\". They ended up giving th...",
+      "My time may be a constraint. I have 50 direct reports spread globally across 15 countries. This means my time is spread thin and I dont have time to propoerly coach the team before their client meetings so they go into meetings without g...",
+      "Our overall company revenue is donw 15% because my team is done 20%. We are starting to talk about redundancies in the operations and tech teams and moral across the company is low which is affecting customer SLA's as motivation drops an..."
+    ],
+    "target_audience": [
+      "Sales team missed targets by 20% each quarter.",
+      "sales team are not getting their commissions which lowers morale, pressure builds on me to deliver results which increases stress. The office is a less fun environment. Also jobs are at risk if this carries on, as a company we are resour...",
+      "they are struggling to understand the value of our product to the customers and as soon as their standard sales pitch is challenged they cont adjust to realign customer expectation with the product value to drive the sale through. For ex...",
+      "I don't think they are preparing properly for meetings so they just give a standard sales pitch rather than adapting it to specific client needs. I think this is because they do not understand customer value and what that means so just p...",
+      "Yes, during a the example meeting I gave above with the hospital, the client asked why the sales person kept talking about clothes rails and the sales person said \"because thats what the product was designed for\". They ended up giving th...",
+      "My time may be a constraint. I have 50 direct reports spread globally across 15 countries. This means my time is spread thin and I dont have time to propoerly coach the team before their client meetings so they go into meetings without g...",
+      "all 50 sales people are well below their targets and facing these challenges. They are a mixture of tenures from 6 months to 5 years sales experience and as a team we are relatively new we have been together for 12 months. Our focus is t..."
+    ],
+    "performance_gaps": [
+      "Sales team missed targets by 20% each quarter.",
+      "sales team are not getting their commissions which lowers morale, pressure builds on me to deliver results which increases stress. The office is a less fun environment. Also jobs are at risk if this carries on, as a company we are resour...",
+      "they are struggling to understand the value of our product to the customers and as soon as their standard sales pitch is challenged they cont adjust to realign customer expectation with the product value to drive the sale through. For ex...",
+      "I don't think they are preparing properly for meetings so they just give a standard sales pitch rather than adapting it to specific client needs. I think this is because they do not understand customer value and what that means so just p...",
+      "Yes, during a the example meeting I gave above with the hospital, the client asked why the sales person kept talking about clothes rails and the sales person said \"because thats what the product was designed for\". They ended up giving th...",
+      "My time may be a constraint. I have 50 direct reports spread globally across 15 countries. This means my time is spread thin and I dont have time to propoerly coach the team before their client meetings so they go into meetings without g...",
+      "all 50 sales people are well below their targets and facing these challenges. They are a mixture of tenures from 6 months to 5 years sales experience and as a team we are relatively new we have been together for 12 months. Our focus is t...",
+      "currently our conversion rate from opportunity to contract is around 10%, I would expect it to be around 30%. If we hit these numbers we would hit our target.  Ideal performance will be each sales person prepare a sales pitch deck for ea..."
+    ],
+    "root_causes": [
+      "they are struggling to understand the value of our product to the customers and as soon as their standard sales pitch is challenged they cont adjust to realign customer expectation with the product value to drive the sale through. For ex...",
+      "I don't think they are preparing properly for meetings so they just give a standard sales pitch rather than adapting it to specific client needs. I think this is because they do not understand customer value and what that means so just p...",
+      "Yes, during a the example meeting I gave above with the hospital, the client asked why the sales person kept talking about clothes rails and the sales person said \"because thats what the product was designed for\". They ended up giving th...",
+      "I dont think they have ever been shown how to do it and they never reach out for help.",
+      "Our overall company revenue is donw 15% because my team is done 20%. We are starting to talk about redundancies in the operations and tech teams and moral across the company is low which is affecting customer SLA's as motivation drops an...",
+      "no"
+    ],
+    "constraints": [
+      "I don't think they are preparing properly for meetings so they just give a standard sales pitch rather than adapting it to specific client needs. I think this is because they do not understand customer value and what that means so just p...",
+      "My time may be a constraint. I have 50 direct reports spread globally across 15 countries. This means my time is spread thin and I dont have time to propoerly coach the team before their client meetings so they go into meetings without g...",
+      "no,. none that I can think of"
+    ],
+    "learning_suitability": [
+      "Translate product capabilities into customer-specific value (reframing and positioning).",
+      "Tailor sales conversations to different customer contexts (avoid script-only pitching).",
+      "Consultative discovery: asking questions to understand the customer’s business and problems.",
+      "Active listening and probing to surface and validate customer needs.",
+      "Structured meeting preparation: clarifying customer intent, hypotheses, and desired outcomes."
+    ],
+    "non_learning_contributors": [
+      "they are struggling to understand the value of our product to the customers and as soon as their standard sales pitch is challenged they cont adjust to realign customer expectation with the product value to drive the sale through. For ex..."
+    ]
+  },
+  "facts": {
+    "business_problem": [
+      "[From message] Sales team missed targets by 20% each quarter.",
+      "[From message] they are struggling to understand the value of our product to the customers and as soon as their standard sales pitch is challenged they cont adjust to realign customer expectation with the product value to drive the sale through. For ex...",
+      "[From message] all 50 sales people are well below their targets and facing these challenges. They are a mixture of tenures from 6 months to 5 years sales experience and as a team we are relatively new we have been together for 12 months. Our focus is t...",
+      "[From message] currently our conversion rate from opportunity to contract is around 10%, I would expect it to be around 30%. If we hit these numbers we would hit our target.  Ideal performance will be each sales person prepare a sales pitch deck for ea..."
+    ],
+    "business_impact": [
+      "[From message] sales team are not getting their commissions which lowers morale, pressure builds on me to deliver results which increases stress. The office is a less fun environment. Also jobs are at risk if this carries on, as a company we are resour...",
+      "[From message] they are struggling to understand the value of our product to the customers and as soon as their standard sales pitch is challenged they cont adjust to realign customer expectation with the product value to drive the sale through. For ex...",
+      "[From message] I don't think they are preparing properly for meetings so they just give a standard sales pitch rather than adapting it to specific client needs. I think this is because they do not understand customer value and what that means so just p...",
+      "[From message] Yes, during a the example meeting I gave above with the hospital, the client asked why the sales person kept talking about clothes rails and the sales person said \"because thats what the product was designed for\". They ended up giving th...",
+      "[From message] My time may be a constraint. I have 50 direct reports spread globally across 15 countries. This means my time is spread thin and I dont have time to propoerly coach the team before their client meetings so they go into meetings without g...",
+      "[From message] Our overall company revenue is donw 15% because my team is done 20%. We are starting to talk about redundancies in the operations and tech teams and moral across the company is low which is affecting customer SLA's as motivation drops an..."
+    ],
+    "target_audience": [
+      "[From message] Sales team missed targets by 20% each quarter.",
+      "[From message] sales team are not getting their commissions which lowers morale, pressure builds on me to deliver results which increases stress. The office is a less fun environment. Also jobs are at risk if this carries on, as a company we are resour...",
+      "[From message] they are struggling to understand the value of our product to the customers and as soon as their standard sales pitch is challenged they cont adjust to realign customer expectation with the product value to drive the sale through. For ex...",
+      "[From message] I don't think they are preparing properly for meetings so they just give a standard sales pitch rather than adapting it to specific client needs. I think this is because they do not understand customer value and what that means so just p...",
+      "[From message] Yes, during a the example meeting I gave above with the hospital, the client asked why the sales person kept talking about clothes rails and the sales person said \"because thats what the product was designed for\". They ended up giving th...",
+      "[From message] My time may be a constraint. I have 50 direct reports spread globally across 15 countries. This means my time is spread thin and I dont have time to propoerly coach the team before their client meetings so they go into meetings without g...",
+      "[From message] all 50 sales people are well below their targets and facing these challenges. They are a mixture of tenures from 6 months to 5 years sales experience and as a team we are relatively new we have been together for 12 months. Our focus is t..."
+    ],
+    "performance_gaps": [
+      "[From message] Sales team missed targets by 20% each quarter.",
+      "[From message] sales team are not getting their commissions which lowers morale, pressure builds on me to deliver results which increases stress. The office is a less fun environment. Also jobs are at risk if this carries on, as a company we are resour...",
+      "[From message] they are struggling to understand the value of our product to the customers and as soon as their standard sales pitch is challenged they cont adjust to realign customer expectation with the product value to drive the sale through. For ex...",
+      "[From message] I don't think they are preparing properly for meetings so they just give a standard sales pitch rather than adapting it to specific client needs. I think this is because they do not understand customer value and what that means so just p...",
+      "[From message] Yes, during a the example meeting I gave above with the hospital, the client asked why the sales person kept talking about clothes rails and the sales person said \"because thats what the product was designed for\". They ended up giving th...",
+      "[From message] My time may be a constraint. I have 50 direct reports spread globally across 15 countries. This means my time is spread thin and I dont have time to propoerly coach the team before their client meetings so they go into meetings without g...",
+      "[From message] all 50 sales people are well below their targets and facing these challenges. They are a mixture of tenures from 6 months to 5 years sales experience and as a team we are relatively new we have been together for 12 months. Our focus is t...",
+      "[From message] currently our conversion rate from opportunity to contract is around 10%, I would expect it to be around 30%. If we hit these numbers we would hit our target.  Ideal performance will be each sales person prepare a sales pitch deck for ea..."
+    ],
+    "root_causes": [
+      "[From message] they are struggling to understand the value of our product to the customers and as soon as their standard sales pitch is challenged they cont adjust to realign customer expectation with the product value to drive the sale through. For ex...",
+      "[From message] I don't think they are preparing properly for meetings so they just give a standard sales pitch rather than adapting it to specific client needs. I think this is because they do not understand customer value and what that means so just p...",
+      "[From message] Yes, during a the example meeting I gave above with the hospital, the client asked why the sales person kept talking about clothes rails and the sales person said \"because thats what the product was designed for\". They ended up giving th...",
+      "[From message] I dont think they have ever been shown how to do it and they never reach out for help.",
+      "[From message] Our overall company revenue is donw 15% because my team is done 20%. We are starting to talk about redundancies in the operations and tech teams and moral across the company is low which is affecting customer SLA's as motivation drops an...",
+      "[From message] no"
+    ],
+    "constraints": [
+      "[From message] I don't think they are preparing properly for meetings so they just give a standard sales pitch rather than adapting it to specific client needs. I think this is because they do not understand customer value and what that means so just p...",
+      "[From message] My time may be a constraint. I have 50 direct reports spread globally across 15 countries. This means my time is spread thin and I dont have time to propoerly coach the team before their client meetings so they go into meetings without g...",
+      "[From message] no,. none that I can think of"
+    ],
+    "learning_suitability": [],
+    "non_learning_contributors": [
+      "[From message] they are struggling to understand the value of our product to the customers and as soon as their standard sales pitch is challenged they cont adjust to realign customer expectation with the product value to drive the sale through. For ex..."
+    ]
+  },
+  "status": {
+    "business_problem": "done",
+    "business_impact": "done",
+    "target_audience": "done",
+    "performance_gaps": "done",
+    "root_causes": "done",
+    "constraints": "done",
+    "learning_suitability": "done",
+    "non_learning_contributors": "done"
+  },
+  "confidence": {
+    "business_problem": 75,
+    "business_impact": 90,
+    "target_audience": 85,
+    "performance_gaps": 85,
+    "root_causes": 85,
+    "constraints": 75,
+    "learning_suitability": 100,
+    "non_learning_contributors": 80
+  },
+  "turn_count": 27
+}
